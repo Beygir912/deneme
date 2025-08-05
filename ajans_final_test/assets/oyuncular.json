@@ -1,0 +1,8555 @@
+[
+  {
+    "isim": "Cristiano Roldano",
+    "kulup": null,
+    "yas": 39,
+    "mevki": "Forvet",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Bitiricilik": 95,
+      "SutGucu": 92,
+      "Güç": 85
+    },
+    "potansiyel": 95,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider",
+      "Hirsli"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Leonel Mezzi",
+    "kulup": null,
+    "yas": 36,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Dribbling": 96,
+      "Teknik": 95,
+      "Bitiricilik": 92
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Lider"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Zlatan Ibrahim",
+    "kulup": null,
+    "yas": 41,
+    "mevki": "Forvet",
+    "ulke": "Isvec",
+    "yetenekSkorlari": {
+      "Bitiricilik": 91,
+      "Güç": 93,
+      "Teknik": 88
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Lider"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Vitor Junior",
+    "kulup": "Lazio",
+    "yas": 29,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 94,
+      "Hız": 92,
+      "Güç": 86
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Kai Neuer",
+    "kulup": null,
+    "yas": 27,
+    "mevki": "Forvet",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 87,
+      "Hız": 91,
+      "Güç": 87
+    },
+    "potansiyel": 96,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Rodrygo Santos",
+    "kulup": "Sporting CP",
+    "yas": 31,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 87,
+      "Hız": 90,
+      "Güç": 87
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Warren Dubois",
+    "kulup": "Napoli",
+    "yas": 27,
+    "mevki": "Forvet",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Bitiricilik": 90,
+      "Hız": 90,
+      "Güç": 85
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Leroy Schmidt",
+    "kulup": "Real Madrid",
+    "yas": 26,
+    "mevki": "Kanat",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Hız": 86,
+      "Dribbling": 91,
+      "Orta Yapma": 90
+    },
+    "potansiyel": 93,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Eden Hazard",
+    "kulup": null,
+    "yas": 26,
+    "mevki": "Orta Saha",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Pas": 95,
+      "Dribbling": 87,
+      "Teknik": 93
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Vitor Gomes",
+    "kulup": "Feyenoord",
+    "yas": 28,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 93,
+      "Dribbling": 92,
+      "Teknik": 87
+    },
+    "potansiyel": 96,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Ruben Felix",
+    "kulup": "Real Madrid",
+    "yas": 31,
+    "mevki": "Kanat",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Hız": 95,
+      "Dribbling": 92,
+      "Orta Yapma": 95
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Leroy Becker",
+    "kulup": "Manchester United",
+    "yas": 28,
+    "mevki": "Forvet",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 85,
+      "Hız": 88,
+      "Güç": 89
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Toby Alderweireld",
+    "kulup": "Real Madrid",
+    "yas": 30,
+    "mevki": "Kanat",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Hız": 94,
+      "Dribbling": 88,
+      "Orta Yapma": 89
+    },
+    "potansiyel": 96,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Theo Camavinga",
+    "kulup": null,
+    "yas": 28,
+    "mevki": "Forvet",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Bitiricilik": 95,
+      "Hız": 92,
+      "Güç": 92
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Thomas Neuer",
+    "kulup": "Bayern Munich",
+    "yas": 30,
+    "mevki": "Forvet",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 86,
+      "Hız": 94,
+      "Güç": 90
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Axel Hazard",
+    "kulup": "Liverpool",
+    "yas": 30,
+    "mevki": "Kanat",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Hız": 92,
+      "Dribbling": 87,
+      "Orta Yapma": 86
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Kevin De Bruyne",
+    "kulup": "Ajax",
+    "yas": 30,
+    "mevki": "Kanat",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Hız": 89,
+      "Dribbling": 90,
+      "Orta Yapma": 94
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Jan Lukaku",
+    "kulup": null,
+    "yas": 27,
+    "mevki": "Forvet",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Bitiricilik": 86,
+      "Hız": 95,
+      "Güç": 88
+    },
+    "potansiyel": 93,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Harry Grealish",
+    "kulup": "Chelsea",
+    "yas": 27,
+    "mevki": "Forvet",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Bitiricilik": 93,
+      "Hız": 85,
+      "Güç": 94
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Emiliano Fernandez",
+    "kulup": "Olympique de Marseille",
+    "yas": 32,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Bitiricilik": 89,
+      "Hız": 88,
+      "Güç": 89
+    },
+    "potansiyel": 96,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Lucas Silva",
+    "kulup": null,
+    "yas": 31,
+    "mevki": "Kanat",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Hız": 89,
+      "Dribbling": 93,
+      "Orta Yapma": 89
+    },
+    "potansiyel": 96,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Thibaut Lukaku",
+    "kulup": "Galatasaray",
+    "yas": 27,
+    "mevki": "Forvet",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Bitiricilik": 86,
+      "Hız": 91,
+      "Güç": 85
+    },
+    "potansiyel": 93,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Joshua Kimmich",
+    "kulup": "Bayern Munich",
+    "yas": 28,
+    "mevki": "Kanat",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Hız": 90,
+      "Dribbling": 89,
+      "Orta Yapma": 89
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Vinicius Alves",
+    "kulup": "Feyenoord",
+    "yas": 26,
+    "mevki": "Kanat",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Hız": 93,
+      "Dribbling": 92,
+      "Orta Yapma": 88
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Diego Romero",
+    "kulup": "Real Madrid",
+    "yas": 28,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Bitiricilik": 85,
+      "Hız": 86,
+      "Güç": 90
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Sven Wagner",
+    "kulup": "Tottenham Hotspur",
+    "yas": 32,
+    "mevki": "Forvet",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 87,
+      "Hız": 88,
+      "Güç": 95
+    },
+    "potansiyel": 93,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Eden Mertens",
+    "kulup": "Olympique de Marseille",
+    "yas": 31,
+    "mevki": "Forvet",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Bitiricilik": 87,
+      "Hız": 85,
+      "Güç": 91
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Jan Hazard",
+    "kulup": null,
+    "yas": 28,
+    "mevki": "Forvet",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Bitiricilik": 95,
+      "Hız": 91,
+      "Güç": 86
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Joao Ronaldo",
+    "kulup": "Bayern Munich",
+    "yas": 28,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 92,
+      "Dribbling": 91,
+      "Teknik": 90
+    },
+    "potansiyel": 96,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Jules Hernandez",
+    "kulup": "Eintracht Frankfurt",
+    "yas": 27,
+    "mevki": "Forvet",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Bitiricilik": 90,
+      "Hız": 89,
+      "Güç": 93
+    },
+    "potansiyel": 93,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Hugo Bernard",
+    "kulup": "Napoli",
+    "yas": 29,
+    "mevki": "Kanat",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Hız": 89,
+      "Dribbling": 90,
+      "Orta Yapma": 93
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Felipe Silva",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 85,
+      "Dribbling": 95,
+      "Teknik": 91
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Jack Stones",
+    "kulup": "Flamengo",
+    "yas": 31,
+    "mevki": "Forvet",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Bitiricilik": 85,
+      "Hız": 87,
+      "Güç": 94
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Ricardo Felix",
+    "kulup": "Palmeiras",
+    "yas": 29,
+    "mevki": "Kanat",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Hız": 88,
+      "Dribbling": 90,
+      "Orta Yapma": 94
+    },
+    "potansiyel": 95,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Kyle Bellinger",
+    "kulup": "AS Roma",
+    "yas": 31,
+    "mevki": "Forvet",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Bitiricilik": 95,
+      "Hız": 95,
+      "Güç": 91
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Jack Stones",
+    "kulup": "Manchester United",
+    "yas": 30,
+    "mevki": "Forvet",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Bitiricilik": 91,
+      "Hız": 93,
+      "Güç": 87
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Ricardo Leao",
+    "kulup": "Arsenal",
+    "yas": 30,
+    "mevki": "Forvet",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Bitiricilik": 95,
+      "Hız": 89,
+      "Güç": 87
+    },
+    "potansiyel": 93,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Kevin Witsel",
+    "kulup": "AC Milan",
+    "yas": 26,
+    "mevki": "Forvet",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Bitiricilik": 86,
+      "Hız": 95,
+      "Güç": 86
+    },
+    "potansiyel": 93,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Harry Bellinger",
+    "kulup": "SL Benfica",
+    "yas": 28,
+    "mevki": "Orta Saha",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Pas": 94,
+      "Dribbling": 87,
+      "Teknik": 85
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Lucas Costa",
+    "kulup": "Sevilla FC",
+    "yas": 31,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 91,
+      "Dribbling": 86,
+      "Teknik": 88
+    },
+    "potansiyel": 96,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Kupa"
+  },
+  {
+    "isim": "Ricardo Guerreiro",
+    "kulup": "Tottenham Hotspur",
+    "yas": 32,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 90,
+      "Dribbling": 88,
+      "Teknik": 92
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Olivier Bernard",
+    "kulup": "Sevilla FC",
+    "yas": 31,
+    "mevki": "Kanat",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Hız": 93,
+      "Dribbling": 89,
+      "Orta Yapma": 94
+    },
+    "potansiyel": 95,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Harry Grealish",
+    "kulup": "Boca Juniors",
+    "yas": 28,
+    "mevki": "Orta Saha",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Pas": 93,
+      "Dribbling": 91,
+      "Teknik": 92
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Profesyonel",
+      "Lider"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Emre Aktürkoğlu",
+    "kulup": "Fenerbahçe",
+    "yas": 34,
+    "mevki": "Kaleci",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Kurtarış": 78,
+      "Refleks": 82,
+      "Pozisyon Alma": 85
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Semih Kılıçsoy",
+    "kulup": null,
+    "yas": 33,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 85,
+      "Dribbling": 79,
+      "Teknik": 78
+    },
+    "potansiyel": 75,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Diogo Leao",
+    "kulup": "Real Betis",
+    "yas": 33,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 76,
+      "Dribbling": 75,
+      "Teknik": 75
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Sandro Ferrari",
+    "kulup": "Hatayspor",
+    "yas": 37,
+    "mevki": "Orta Saha",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Pas": 83,
+      "Dribbling": 79,
+      "Teknik": 84
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Barış Akgün",
+    "kulup": "SC Farense",
+    "yas": 35,
+    "mevki": "Kaleci",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Kurtarış": 84,
+      "Refleks": 85,
+      "Pozisyon Alma": 78
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Nicolo Chiesa",
+    "kulup": null,
+    "yas": 34,
+    "mevki": "Defans",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 82,
+      "Güç": 77
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Sergio Ramos",
+    "kulup": "Villarreal CF",
+    "yas": 36,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 83,
+      "Güç": 75
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Kaan Öztürk",
+    "kulup": "Go Ahead Eagles",
+    "yas": 35,
+    "mevki": "Defans",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Müdahale": 82,
+      "Pozisyon Alma": 78,
+      "Güç": 84
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Kerem Şahin",
+    "kulup": "Aston Villa",
+    "yas": 37,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 85,
+      "Dribbling": 82,
+      "Teknik": 80
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Yusuf Çelik",
+    "kulup": null,
+    "yas": 37,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 75,
+      "Dribbling": 75,
+      "Teknik": 79
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Ricardo Guerreiro",
+    "kulup": "Everton",
+    "yas": 37,
+    "mevki": "Kaleci",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Kurtarış": 84,
+      "Refleks": 78,
+      "Pozisyon Alma": 85
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Ricardo Felix",
+    "kulup": "Kasımpaşa",
+    "yas": 35,
+    "mevki": "Defans",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Müdahale": 77,
+      "Pozisyon Alma": 75,
+      "Güç": 79
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Giorgio Donnarumma",
+    "kulup": "Swansea City",
+    "yas": 34,
+    "mevki": "Defans",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Müdahale": 80,
+      "Pozisyon Alma": 77,
+      "Güç": 82
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Lamine Lopez",
+    "kulup": "SC Braga",
+    "yas": 36,
+    "mevki": "Kaleci",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 84,
+      "Refleks": 75,
+      "Pozisyon Alma": 84
+    },
+    "potansiyel": 75,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Giovanni Rossi",
+    "kulup": "Gil Vicente FC",
+    "yas": 38,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 83,
+      "Refleks": 78,
+      "Pozisyon Alma": 84
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Thomas Musiala",
+    "kulup": "Cagliari",
+    "yas": 34,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 85,
+      "Pozisyon Alma": 84,
+      "Güç": 83
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Giovanni Romano",
+    "kulup": "SC Freiburg",
+    "yas": 38,
+    "mevki": "Defans",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Müdahale": 80,
+      "Pozisyon Alma": 81,
+      "Güç": 81
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Gavi Torres",
+    "kulup": "Başakşehir FK",
+    "yas": 35,
+    "mevki": "Orta Saha",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Pas": 81,
+      "Dribbling": 78,
+      "Teknik": 82
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Oğuzhan Yılmaz",
+    "kulup": "Beşiktaş",
+    "yas": 36,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 81,
+      "Dribbling": 84,
+      "Teknik": 80
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Rodri Lopez",
+    "kulup": "Stade Rennais",
+    "yas": 38,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 84,
+      "Güç": 82
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Jamal Musiala",
+    "kulup": "Banfield",
+    "yas": 38,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 77,
+      "Pozisyon Alma": 81,
+      "Güç": 80
+    },
+    "potansiyel": 75,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Pepe Carvalho",
+    "kulup": "Estudiantes",
+    "yas": 35,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 80,
+      "Dribbling": 76,
+      "Teknik": 77
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Dani Gonzalez",
+    "kulup": "Crystal Palace",
+    "yas": 35,
+    "mevki": "Kaleci",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 81,
+      "Refleks": 75,
+      "Pozisyon Alma": 81
+    },
+    "potansiyel": 75,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Pepe Pereira",
+    "kulup": null,
+    "yas": 35,
+    "mevki": "Kaleci",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Kurtarış": 77,
+      "Refleks": 84,
+      "Pozisyon Alma": 75
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Manuel Wirtz",
+    "kulup": "Racing Club",
+    "yas": 38,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 75,
+      "Güç": 77
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Kai Becker",
+    "kulup": "West Bromwich Albion",
+    "yas": 38,
+    "mevki": "Orta Saha",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Pas": 76,
+      "Dribbling": 75,
+      "Teknik": 85
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Pepe Ronaldo",
+    "kulup": "Estoril Praia",
+    "yas": 35,
+    "mevki": "Defans",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Müdahale": 81,
+      "Pozisyon Alma": 82,
+      "Güç": 80
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Marco Tonali",
+    "kulup": "Almería",
+    "yas": 34,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 80,
+      "Refleks": 81,
+      "Pozisyon Alma": 76
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Nicolo Ricci",
+    "kulup": "VfL Bochum",
+    "yas": 33,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 76,
+      "Refleks": 81,
+      "Pozisyon Alma": 83
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Semih Şahin",
+    "kulup": "Hellas Verona",
+    "yas": 33,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 85,
+      "Dribbling": 83,
+      "Teknik": 78
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Manuel Kimmich",
+    "kulup": "LOSC Lille",
+    "yas": 38,
+    "mevki": "Kaleci",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 81,
+      "Refleks": 83,
+      "Pozisyon Alma": 78
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Giovanni Rossi",
+    "kulup": "Defensa y Justicia",
+    "yas": 33,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 80,
+      "Refleks": 76,
+      "Pozisyon Alma": 81
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Bernardo Ronaldo",
+    "kulup": "RKC Waalwijk",
+    "yas": 37,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 81,
+      "Dribbling": 79,
+      "Teknik": 80
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Pepe Guerreiro",
+    "kulup": "Celta Vigo",
+    "yas": 35,
+    "mevki": "Defans",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Müdahale": 81,
+      "Pozisyon Alma": 82,
+      "Güç": 83
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Sergio Gonzalez",
+    "kulup": "Tigre",
+    "yas": 34,
+    "mevki": "Orta Saha",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Pas": 78,
+      "Dribbling": 75,
+      "Teknik": 75
+    },
+    "potansiyel": 75,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Pedri Gonzalez",
+    "kulup": "Excelsior",
+    "yas": 33,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 85,
+      "Güç": 80
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Jamal Becker",
+    "kulup": "Racing Club",
+    "yas": 34,
+    "mevki": "Kaleci",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 77,
+      "Refleks": 82,
+      "Pozisyon Alma": 84
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Marco Ricci",
+    "kulup": null,
+    "yas": 38,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 78,
+      "Refleks": 75,
+      "Pozisyon Alma": 77
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Dani Martinez",
+    "kulup": "Internacional",
+    "yas": 34,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 85,
+      "Pozisyon Alma": 84,
+      "Güç": 76
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Ferran Perez",
+    "kulup": "SC Braga",
+    "yas": 35,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 83,
+      "Pozisyon Alma": 85,
+      "Güç": 78
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Can Güler",
+    "kulup": "Heidenheim",
+    "yas": 37,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 84,
+      "Dribbling": 82,
+      "Teknik": 84
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Sergio Gonzalez",
+    "kulup": null,
+    "yas": 35,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 80,
+      "Güç": 84
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Rodri Lopez",
+    "kulup": "Boavista FC",
+    "yas": 38,
+    "mevki": "Kaleci",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 75,
+      "Refleks": 80,
+      "Pozisyon Alma": 85
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Leroy Schulz",
+    "kulup": "Cruzeiro",
+    "yas": 38,
+    "mevki": "Orta Saha",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Pas": 84,
+      "Dribbling": 80,
+      "Teknik": 79
+    },
+    "potansiyel": 75,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Alvaro Torres",
+    "kulup": "Talleres de Córdoba",
+    "yas": 33,
+    "mevki": "Orta Saha",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Pas": 77,
+      "Dribbling": 75,
+      "Teknik": 75
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Mert Çelik",
+    "kulup": "Girona FC",
+    "yas": 36,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 79,
+      "Dribbling": 81,
+      "Teknik": 81
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Nuno Ronaldo",
+    "kulup": "Bournemouth",
+    "yas": 33,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 78,
+      "Dribbling": 79,
+      "Teknik": 84
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Rafael Carvalho",
+    "kulup": "Bolton Wanderers",
+    "yas": 33,
+    "mevki": "Kaleci",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Kurtarış": 82,
+      "Refleks": 81,
+      "Pozisyon Alma": 77
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Andrea Tonali",
+    "kulup": "AZ Alkmaar",
+    "yas": 37,
+    "mevki": "Orta Saha",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Pas": 76,
+      "Dribbling": 82,
+      "Teknik": 75
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Sergio Sanchez",
+    "kulup": "Fulham",
+    "yas": 36,
+    "mevki": "Orta Saha",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Pas": 80,
+      "Dribbling": 82,
+      "Teknik": 79
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Ruben Pereira",
+    "kulup": "Gimnasia y Esgrima",
+    "yas": 38,
+    "mevki": "Defans",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Müdahale": 85,
+      "Pozisyon Alma": 78,
+      "Güç": 76
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Joshua Wagner",
+    "kulup": "Torino",
+    "yas": 34,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 80,
+      "Güç": 80
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Rodri Ramos",
+    "kulup": null,
+    "yas": 35,
+    "mevki": "Kaleci",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 85,
+      "Refleks": 80,
+      "Pozisyon Alma": 76
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Ricardo Carvalho",
+    "kulup": null,
+    "yas": 33,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 76,
+      "Dribbling": 78,
+      "Teknik": 78
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Miras"
+  },
+  {
+    "isim": "Federico Rossi",
+    "kulup": "Watford",
+    "yas": 37,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 83,
+      "Refleks": 80,
+      "Pozisyon Alma": 75
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Lars Schulz",
+    "kulup": "Red Bull Bragantino",
+    "yas": 34,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 85,
+      "Pozisyon Alma": 83,
+      "Güç": 77
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Can Güler",
+    "kulup": "Real Betis",
+    "yas": 38,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 75,
+      "Dribbling": 77,
+      "Teknik": 77
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Rafael Dias",
+    "kulup": "Argentinos Juniors",
+    "yas": 38,
+    "mevki": "Defans",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Müdahale": 76,
+      "Pozisyon Alma": 84,
+      "Güç": 81
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Joao Pereira",
+    "kulup": null,
+    "yas": 37,
+    "mevki": "Defans",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Müdahale": 83,
+      "Pozisyon Alma": 78,
+      "Güç": 77
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Giorgio Rossi",
+    "kulup": "Crystal Palace",
+    "yas": 33,
+    "mevki": "Defans",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 80,
+      "Güç": 85
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Lider",
+      "Sadik"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Warren Camavinga",
+    "kulup": "Empoli",
+    "yas": 16,
+    "mevki": "Forvet",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Bitiricilik": 60,
+      "Hız": 68,
+      "Güç": 73
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Eduardo Dubois",
+    "kulup": "Ümraniyespor",
+    "yas": 18,
+    "mevki": "Orta Saha",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Pas": 62,
+      "Dribbling": 72,
+      "Teknik": 63
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Savio Costa",
+    "kulup": "İstanbulspor",
+    "yas": 19,
+    "mevki": "Defans",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Müdahale": 71,
+      "Pozisyon Alma": 67,
+      "Güç": 60
+    },
+    "potansiyel": 95,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Leroy Becker",
+    "kulup": "Nottingham Forest",
+    "yas": 17,
+    "mevki": "Kanat",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Hız": 70,
+      "Dribbling": 61,
+      "Orta Yapma": 66
+    },
+    "potansiyel": 93,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Joao Roque",
+    "kulup": "Watford",
+    "yas": 16,
+    "mevki": "Kanat",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Hız": 70,
+      "Dribbling": 71,
+      "Orta Yapma": 61
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Memphis Weghorst",
+    "kulup": "Blackburn Rovers",
+    "yas": 16,
+    "mevki": "Orta Saha",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Pas": 69,
+      "Dribbling": 64,
+      "Teknik": 65
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Olivier Martin",
+    "kulup": "Alanyaspor",
+    "yas": 16,
+    "mevki": "Orta Saha",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Pas": 64,
+      "Dribbling": 65,
+      "Teknik": 75
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Alvaro Rodriguez",
+    "kulup": null,
+    "yas": 17,
+    "mevki": "Kanat",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Hız": 66,
+      "Dribbling": 64,
+      "Orta Yapma": 70
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Ruben Leao",
+    "kulup": "Preston North End",
+    "yas": 19,
+    "mevki": "Defans",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Müdahale": 63,
+      "Pozisyon Alma": 74,
+      "Güç": 71
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Angel Messi",
+    "kulup": "Argentinos Juniors",
+    "yas": 16,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Bitiricilik": 60,
+      "Hız": 71,
+      "Güç": 65
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Semih Demir",
+    "kulup": null,
+    "yas": 19,
+    "mevki": "Kanat",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Hız": 65,
+      "Dribbling": 67,
+      "Orta Yapma": 66
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Theo Camavinga",
+    "kulup": null,
+    "yas": 17,
+    "mevki": "Forvet",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Bitiricilik": 68,
+      "Hız": 71,
+      "Güç": 75
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Mert Öztürk",
+    "kulup": null,
+    "yas": 19,
+    "mevki": "Defans",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Müdahale": 73,
+      "Pozisyon Alma": 75,
+      "Güç": 67
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Xavi de Jong",
+    "kulup": "Udinese",
+    "yas": 18,
+    "mevki": "Defans",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Müdahale": 67,
+      "Pozisyon Alma": 69,
+      "Güç": 60
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Lamine Sanchez",
+    "kulup": "Rotherham United",
+    "yas": 16,
+    "mevki": "Kanat",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Hız": 73,
+      "Dribbling": 69,
+      "Orta Yapma": 66
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Joao Alves",
+    "kulup": null,
+    "yas": 19,
+    "mevki": "Kanat",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Hız": 62,
+      "Dribbling": 61,
+      "Orta Yapma": 74
+    },
+    "potansiyel": 95,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Xavi Bergwijn",
+    "kulup": "Peterborough United",
+    "yas": 19,
+    "mevki": "Kanat",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Hız": 66,
+      "Dribbling": 68,
+      "Orta Yapma": 65
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Vinicius Costa",
+    "kulup": "Ümraniyespor",
+    "yas": 18,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 70,
+      "Hız": 62,
+      "Güç": 66
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Ferran Garcia",
+    "kulup": "İstanbulspor",
+    "yas": 18,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 74,
+      "Pozisyon Alma": 70,
+      "Güç": 73
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Thomas Neuer",
+    "kulup": "Adanaspor",
+    "yas": 19,
+    "mevki": "Kanat",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Hız": 67,
+      "Dribbling": 60,
+      "Orta Yapma": 65
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Jules Mbappe",
+    "kulup": "Millwall",
+    "yas": 18,
+    "mevki": "Defans",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Müdahale": 74,
+      "Pozisyon Alma": 70,
+      "Güç": 74
+    },
+    "potansiyel": 93,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Yusuf Yılmaz",
+    "kulup": "Oxford United",
+    "yas": 18,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 65,
+      "Dribbling": 61,
+      "Teknik": 67
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Pepe Felix",
+    "kulup": "İstanbulspor",
+    "yas": 16,
+    "mevki": "Kanat",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Hız": 72,
+      "Dribbling": 68,
+      "Orta Yapma": 67
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Ruben Felix",
+    "kulup": "Empoli",
+    "yas": 19,
+    "mevki": "Defans",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Müdahale": 71,
+      "Pozisyon Alma": 62,
+      "Güç": 62
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Kylian Moreau",
+    "kulup": null,
+    "yas": 18,
+    "mevki": "Forvet",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Bitiricilik": 61,
+      "Hız": 63,
+      "Güç": 61
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Memphis Blind",
+    "kulup": "Keçiörengücü",
+    "yas": 16,
+    "mevki": "Defans",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Müdahale": 68,
+      "Pozisyon Alma": 71,
+      "Güç": 71
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Jurgen Müller",
+    "kulup": "Gil Vicente FC",
+    "yas": 16,
+    "mevki": "Orta Saha",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Pas": 73,
+      "Dribbling": 69,
+      "Teknik": 60
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Jamal Musiala",
+    "kulup": "Şanlıurfaspor",
+    "yas": 19,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 68,
+      "Pozisyon Alma": 75,
+      "Güç": 60
+    },
+    "potansiyel": 95,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Lisandro Fernandez",
+    "kulup": "Erzurumspor FK",
+    "yas": 16,
+    "mevki": "Defans",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Müdahale": 66,
+      "Pozisyon Alma": 63,
+      "Güç": 72
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Pedri Garcia",
+    "kulup": "Adanaspor",
+    "yas": 16,
+    "mevki": "Kanat",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Hız": 68,
+      "Dribbling": 72,
+      "Orta Yapma": 69
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Kerem Aktürkoğlu",
+    "kulup": null,
+    "yas": 19,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 75,
+      "Dribbling": 69,
+      "Teknik": 65
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Alvaro Torres",
+    "kulup": null,
+    "yas": 17,
+    "mevki": "Kanat",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Hız": 75,
+      "Dribbling": 72,
+      "Orta Yapma": 73
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Thomas Havertz",
+    "kulup": "Ümraniyespor",
+    "yas": 16,
+    "mevki": "Forvet",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 66,
+      "Hız": 64,
+      "Güç": 63
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Ruben Silva",
+    "kulup": null,
+    "yas": 19,
+    "mevki": "Kanat",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Hız": 63,
+      "Dribbling": 69,
+      "Orta Yapma": 74
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Vitor Alves",
+    "kulup": "Derby County",
+    "yas": 17,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 64,
+      "Hız": 65,
+      "Güç": 64
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Marco Yamal",
+    "kulup": "Bandırmaspor",
+    "yas": 16,
+    "mevki": "Orta Saha",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Pas": 60,
+      "Dribbling": 62,
+      "Teknik": 75
+    },
+    "potansiyel": 93,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Cody Dumfries",
+    "kulup": "Manisa FK",
+    "yas": 19,
+    "mevki": "Orta Saha",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Pas": 70,
+      "Dribbling": 65,
+      "Teknik": 71
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Alvaro Lopez",
+    "kulup": "FC Köln",
+    "yas": 18,
+    "mevki": "Kanat",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Hız": 70,
+      "Dribbling": 67,
+      "Orta Yapma": 72
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Endrick Santos",
+    "kulup": "Boluspor",
+    "yas": 17,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 69,
+      "Hız": 60,
+      "Güç": 73
+    },
+    "potansiyel": 95,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Xavi van Dijk",
+    "kulup": null,
+    "yas": 19,
+    "mevki": "Orta Saha",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Pas": 67,
+      "Dribbling": 62,
+      "Teknik": 67
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Lautaro Messi",
+    "kulup": null,
+    "yas": 19,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Bitiricilik": 65,
+      "Hız": 61,
+      "Güç": 70
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Kerem Kaya",
+    "kulup": null,
+    "yas": 16,
+    "mevki": "Forvet",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Bitiricilik": 75,
+      "Hız": 70,
+      "Güç": 70
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Paulo Fernandez",
+    "kulup": "Darmstadt 98",
+    "yas": 17,
+    "mevki": "Kanat",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Hız": 65,
+      "Dribbling": 75,
+      "Orta Yapma": 62
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Felipe Silva",
+    "kulup": "Erzurumspor FK",
+    "yas": 17,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 66,
+      "Dribbling": 68,
+      "Teknik": 63
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Enzo Paredes",
+    "kulup": "Fortaleza",
+    "yas": 18,
+    "mevki": "Defans",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Müdahale": 67,
+      "Pozisyon Alma": 68,
+      "Güç": 72
+    },
+    "potansiyel": 95,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Vinicius Gomes",
+    "kulup": "Rio Ave FC",
+    "yas": 17,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 73,
+      "Hız": 66,
+      "Güç": 66
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Nuno Carvalho",
+    "kulup": "SC Farense",
+    "yas": 17,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 68,
+      "Dribbling": 74,
+      "Teknik": 73
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Eduardo Moreau",
+    "kulup": "Sakaryaspor",
+    "yas": 16,
+    "mevki": "Defans",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Müdahale": 60,
+      "Pozisyon Alma": 61,
+      "Güç": 70
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Lars Wagner",
+    "kulup": null,
+    "yas": 17,
+    "mevki": "Orta Saha",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Pas": 70,
+      "Dribbling": 68,
+      "Teknik": 71
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Leny Robert",
+    "kulup": "Empoli",
+    "yas": 18,
+    "mevki": "Forvet",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Bitiricilik": 65,
+      "Hız": 62,
+      "Güç": 75
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Sergio Yamal",
+    "kulup": null,
+    "yas": 19,
+    "mevki": "Forvet",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 63,
+      "Hız": 74,
+      "Güç": 67
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Felipe Alves",
+    "kulup": "Oxford United",
+    "yas": 19,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 70,
+      "Dribbling": 70,
+      "Teknik": 73
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Gavi Ramos",
+    "kulup": "Coritiba",
+    "yas": 19,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 71,
+      "Güç": 72
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Paulo Fernandez",
+    "kulup": "Adanaspor",
+    "yas": 17,
+    "mevki": "Defans",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Müdahale": 66,
+      "Pozisyon Alma": 75,
+      "Güç": 62
+    },
+    "potansiyel": 93,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Emiliano Fernandez",
+    "kulup": null,
+    "yas": 17,
+    "mevki": "Orta Saha",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Pas": 70,
+      "Dribbling": 70,
+      "Teknik": 62
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Vitor Pereira",
+    "kulup": "Tuzlaspor",
+    "yas": 19,
+    "mevki": "Kanat",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Hız": 60,
+      "Dribbling": 74,
+      "Orta Yapma": 75
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Pedri Torres",
+    "kulup": "Keçiörengücü",
+    "yas": 17,
+    "mevki": "Forvet",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 72,
+      "Hız": 71,
+      "Güç": 75
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Nuno Mendes",
+    "kulup": "Bodrum FK",
+    "yas": 17,
+    "mevki": "Defans",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Müdahale": 71,
+      "Pozisyon Alma": 63,
+      "Güç": 74
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Manuel Becker",
+    "kulup": "Çorum FK",
+    "yas": 17,
+    "mevki": "Orta Saha",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Pas": 64,
+      "Dribbling": 64,
+      "Teknik": 71
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Ruben Dias",
+    "kulup": null,
+    "yas": 19,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 63,
+      "Dribbling": 65,
+      "Teknik": 60
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Cristiano Mendes",
+    "kulup": null,
+    "yas": 18,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 63,
+      "Dribbling": 65,
+      "Teknik": 65
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Kaan Aktürkoğlu",
+    "kulup": "Şanlıurfaspor",
+    "yas": 19,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 61,
+      "Dribbling": 69,
+      "Teknik": 72
+    },
+    "potansiyel": 95,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Lisandro Romero",
+    "kulup": "Bodrum FK",
+    "yas": 19,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Bitiricilik": 75,
+      "Hız": 73,
+      "Güç": 67
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Warren Martin",
+    "kulup": "Genoa",
+    "yas": 19,
+    "mevki": "Defans",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Müdahale": 66,
+      "Pozisyon Alma": 66,
+      "Güç": 69
+    },
+    "potansiyel": 93,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Thomas Becker",
+    "kulup": "Bristol City",
+    "yas": 17,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 71,
+      "Pozisyon Alma": 65,
+      "Güç": 68
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Florian Becker",
+    "kulup": "Ümraniyespor",
+    "yas": 17,
+    "mevki": "Kanat",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Hız": 61,
+      "Dribbling": 73,
+      "Orta Yapma": 62
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Leroy Müller",
+    "kulup": "FC Vizela",
+    "yas": 18,
+    "mevki": "Orta Saha",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Pas": 74,
+      "Dribbling": 75,
+      "Teknik": 61
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Cody Weghorst",
+    "kulup": "Oxford United",
+    "yas": 18,
+    "mevki": "Kanat",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Hız": 72,
+      "Dribbling": 60,
+      "Orta Yapma": 75
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Endrick Pereira",
+    "kulup": "Kasımpaşa",
+    "yas": 17,
+    "mevki": "Defans",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Müdahale": 64,
+      "Pozisyon Alma": 73,
+      "Güç": 60
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Kylian Bernard",
+    "kulup": null,
+    "yas": 18,
+    "mevki": "Kanat",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Hız": 64,
+      "Dribbling": 70,
+      "Orta Yapma": 63
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Ferran Sanchez",
+    "kulup": "Çorum FK",
+    "yas": 19,
+    "mevki": "Orta Saha",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Pas": 72,
+      "Dribbling": 62,
+      "Teknik": 62
+    },
+    "potansiyel": 95,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Leny Mbappe",
+    "kulup": null,
+    "yas": 18,
+    "mevki": "Defans",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Müdahale": 74,
+      "Pozisyon Alma": 60,
+      "Güç": 63
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Bruno Pereira",
+    "kulup": "Alanyaspor",
+    "yas": 19,
+    "mevki": "Kanat",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Hız": 67,
+      "Dribbling": 66,
+      "Orta Yapma": 63
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Julian Martinez",
+    "kulup": "Alanyaspor",
+    "yas": 18,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Bitiricilik": 66,
+      "Hız": 69,
+      "Güç": 69
+    },
+    "potansiyel": 92,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Cristiano Fernandes",
+    "kulup": null,
+    "yas": 16,
+    "mevki": "Kanat",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Hız": 73,
+      "Dribbling": 62,
+      "Orta Yapma": 71
+    },
+    "potansiyel": 90,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Kaan Güler",
+    "kulup": "FC Augsburg",
+    "yas": 19,
+    "mevki": "Forvet",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Bitiricilik": 64,
+      "Hız": 65,
+      "Güç": 65
+    },
+    "potansiyel": 91,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Vinicius Santos",
+    "kulup": "Altay",
+    "yas": 17,
+    "mevki": "Defans",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Müdahale": 74,
+      "Pozisyon Alma": 60,
+      "Güç": 60
+    },
+    "potansiyel": 94,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Mert Şahin",
+    "kulup": "Plymouth Argyle",
+    "yas": 17,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 61,
+      "Dribbling": 64,
+      "Teknik": 71
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Sven Neuer",
+    "kulup": "Fortuna Sittard",
+    "yas": 16,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 68,
+      "Pozisyon Alma": 66,
+      "Güç": 64
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Memphis de Ligt",
+    "kulup": "Adanaspor",
+    "yas": 17,
+    "mevki": "Forvet",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Bitiricilik": 73,
+      "Hız": 66,
+      "Güç": 65
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Hirsli"
+    ],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Felipe Alves",
+    "kulup": "Grêmio",
+    "yas": 26,
+    "mevki": "Kanat",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Hız": 80,
+      "Dribbling": 88,
+      "Orta Yapma": 83
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Giovanni Gallo",
+    "kulup": "Real Betis",
+    "yas": 24,
+    "mevki": "Forvet",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 81,
+      "Hız": 85,
+      "Güç": 81
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Bruno Silva",
+    "kulup": "Santos",
+    "yas": 25,
+    "mevki": "Forvet",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Bitiricilik": 81,
+      "Hız": 82,
+      "Güç": 84
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Savio Pereira",
+    "kulup": "Atalanta BC",
+    "yas": 28,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 81,
+      "Dribbling": 84,
+      "Teknik": 85
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Rodrygo Alves",
+    "kulup": "Göztepe",
+    "yas": 27,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 82,
+      "Dribbling": 81,
+      "Teknik": 81
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Virgil Simons",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Kanat",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Hız": 87,
+      "Dribbling": 85,
+      "Orta Yapma": 84
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Ruben Dias",
+    "kulup": "AS Roma",
+    "yas": 25,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 85,
+      "Dribbling": 88,
+      "Teknik": 84
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Kylian Zaire-Emery",
+    "kulup": "Borussia Dortmund",
+    "yas": 24,
+    "mevki": "Kanat",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Hız": 85,
+      "Dribbling": 83,
+      "Orta Yapma": 82
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Vinicius Gomes",
+    "kulup": "TSG Hoffenheim",
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 83,
+      "Dribbling": 82,
+      "Teknik": 85
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Alessandro Rossi",
+    "kulup": "Sporting CP",
+    "yas": 25,
+    "mevki": "Forvet",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 80,
+      "Hız": 83,
+      "Güç": 81
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Jules Giroud",
+    "kulup": null,
+    "yas": 28,
+    "mevki": "Kanat",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Hız": 87,
+      "Dribbling": 88,
+      "Orta Yapma": 81
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Joao Alves",
+    "kulup": "Feyenoord",
+    "yas": 24,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 80,
+      "Hız": 80,
+      "Güç": 81
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Diego Fernandez",
+    "kulup": null,
+    "yas": 28,
+    "mevki": "Orta Saha",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Pas": 86,
+      "Dribbling": 87,
+      "Teknik": 84
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Gabriel Junior",
+    "kulup": "Brentford",
+    "yas": 28,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 83,
+      "Hız": 83,
+      "Güç": 88
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Enzo Romero",
+    "kulup": "Red Bull Bragantino",
+    "yas": 23,
+    "mevki": "Kanat",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Hız": 87,
+      "Dribbling": 86,
+      "Orta Yapma": 82
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Gabriel Alves",
+    "kulup": "SL Benfica",
+    "yas": 24,
+    "mevki": "Kanat",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Hız": 86,
+      "Dribbling": 80,
+      "Orta Yapma": 82
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Matthijs Simons",
+    "kulup": null,
+    "yas": 24,
+    "mevki": "Kanat",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Hız": 88,
+      "Dribbling": 84,
+      "Orta Yapma": 84
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Matteo Ricci",
+    "kulup": "Cagliari",
+    "yas": 26,
+    "mevki": "Forvet",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 84,
+      "Hız": 87,
+      "Güç": 84
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Savio Santos",
+    "kulup": "Villarreal CF",
+    "yas": 28,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 80,
+      "Hız": 84,
+      "Güç": 81
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Vinicius Pereira",
+    "kulup": "FC Porto",
+    "yas": 28,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 85,
+      "Hız": 85,
+      "Güç": 84
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Alessandro Tonali",
+    "kulup": "Sakaryaspor",
+    "yas": 28,
+    "mevki": "Forvet",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 85,
+      "Hız": 80,
+      "Güç": 86
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Bruno Carvalho",
+    "kulup": "Hellas Verona",
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 83,
+      "Dribbling": 81,
+      "Teknik": 86
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Ruben Fernandes",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Forvet",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Bitiricilik": 81,
+      "Hız": 87,
+      "Güç": 80
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Gabriel Santos",
+    "kulup": "Real Madrid",
+    "yas": 26,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 86,
+      "Dribbling": 88,
+      "Teknik": 81
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Paulo Fernandez",
+    "kulup": "Bayer Leverkusen",
+    "yas": 26,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Bitiricilik": 81,
+      "Hız": 86,
+      "Güç": 86
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Gabriel Felipe",
+    "kulup": "AS Roma",
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 86,
+      "Dribbling": 87,
+      "Teknik": 84
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Julian Dybala",
+    "kulup": null,
+    "yas": 23,
+    "mevki": "Orta Saha",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Pas": 85,
+      "Dribbling": 80,
+      "Teknik": 87
+    },
+    "potansiyel": 89,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Kylian Mbappe",
+    "kulup": "Real Madrid",
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Pas": 82,
+      "Dribbling": 87,
+      "Teknik": 81
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Steven Gakpo",
+    "kulup": "Monza",
+    "yas": 28,
+    "mevki": "Kanat",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Hız": 86,
+      "Dribbling": 84,
+      "Orta Yapma": 84
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Matteo Chiesa",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Kanat",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Hız": 85,
+      "Dribbling": 84,
+      "Orta Yapma": 88
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Mathys Moreau",
+    "kulup": "Corinthians",
+    "yas": 24,
+    "mevki": "Orta Saha",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Pas": 84,
+      "Dribbling": 83,
+      "Teknik": 87
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Lucas Felipe",
+    "kulup": "RC Lens",
+    "yas": 24,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 80,
+      "Hız": 84,
+      "Güç": 86
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Paulo Alvarez",
+    "kulup": "Sassuolo",
+    "yas": 26,
+    "mevki": "Kanat",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Hız": 86,
+      "Dribbling": 85,
+      "Orta Yapma": 81
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Lautaro Mac Allister",
+    "kulup": "Sakaryaspor",
+    "yas": 23,
+    "mevki": "Kanat",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Hız": 83,
+      "Dribbling": 83,
+      "Orta Yapma": 88
+    },
+    "potansiyel": 88,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Ruben Felix",
+    "kulup": "Fiorentina",
+    "yas": 28,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 88,
+      "Dribbling": 82,
+      "Teknik": 86
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Endrick Roque",
+    "kulup": "Ajax",
+    "yas": 24,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 83,
+      "Hız": 83,
+      "Güç": 87
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Antoine Zaire-Emery",
+    "kulup": "Barnsley",
+    "yas": 29,
+    "mevki": "Forvet",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Bitiricilik": 85,
+      "Hız": 80,
+      "Güç": 86
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Leonel Fernandez",
+    "kulup": "Sivasspor",
+    "yas": 24,
+    "mevki": "Orta Saha",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Pas": 87,
+      "Dribbling": 82,
+      "Teknik": 88
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Giovanni Gallo",
+    "kulup": "Newcastle United",
+    "yas": 26,
+    "mevki": "Kanat",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Hız": 87,
+      "Dribbling": 81,
+      "Orta Yapma": 81
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Vitor Alves",
+    "kulup": "PSV Eindhoven",
+    "yas": 24,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 87,
+      "Hız": 87,
+      "Güç": 82
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Tembel",
+      "Tartismaci"
+    ],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Kyle Saka",
+    "kulup": "Huracán",
+    "yas": 28,
+    "mevki": "Kaleci",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Kurtarış": 73,
+      "Refleks": 71,
+      "Pozisyon Alma": 71
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Thomas Becker",
+    "kulup": null,
+    "yas": 27,
+    "mevki": "Orta Saha",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Pas": 70,
+      "Dribbling": 74,
+      "Teknik": 73
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Marco Rossi",
+    "kulup": "Plymouth Argyle",
+    "yas": 28,
+    "mevki": "Orta Saha",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Pas": 76,
+      "Dribbling": 73,
+      "Teknik": 79
+    },
+    "potansiyel": 71,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Sergio Gonzalez",
+    "kulup": "Boluspor",
+    "yas": 31,
+    "mevki": "Kaleci",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 78,
+      "Refleks": 72,
+      "Pozisyon Alma": 77
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Nico Yamal",
+    "kulup": "Manisa FK",
+    "yas": 30,
+    "mevki": "Kaleci",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 76,
+      "Refleks": 76,
+      "Pozisyon Alma": 80
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Florian Becker",
+    "kulup": "Altay",
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 76,
+      "Pozisyon Alma": 73,
+      "Güç": 77
+    },
+    "potansiyel": 73,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Harry Kane",
+    "kulup": "Altay",
+    "yas": 28,
+    "mevki": "Defans",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Müdahale": 80,
+      "Pozisyon Alma": 76,
+      "Güç": 76
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Manuel Kimmich",
+    "kulup": "Bristol City",
+    "yas": 30,
+    "mevki": "Kaleci",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 74,
+      "Refleks": 77,
+      "Pozisyon Alma": 74
+    },
+    "potansiyel": 73,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Oğuzhan Güler",
+    "kulup": "Giresunspor",
+    "yas": 30,
+    "mevki": "Defans",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Müdahale": 73,
+      "Pozisyon Alma": 78,
+      "Güç": 78
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Harry Foden",
+    "kulup": "Coritiba",
+    "yas": 32,
+    "mevki": "Kaleci",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Kurtarış": 72,
+      "Refleks": 76,
+      "Pozisyon Alma": 70
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Semih Öztürk",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Müdahale": 77,
+      "Pozisyon Alma": 77,
+      "Güç": 71
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Sandro Ricci",
+    "kulup": "Şanlıurfaspor",
+    "yas": 30,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 77,
+      "Refleks": 71,
+      "Pozisyon Alma": 70
+    },
+    "potansiyel": 75,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Declan Rice",
+    "kulup": "América Mineiro",
+    "yas": 32,
+    "mevki": "Defans",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 73,
+      "Güç": 72
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Marco Donnarumma",
+    "kulup": "FC Augsburg",
+    "yas": 31,
+    "mevki": "Orta Saha",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Pas": 80,
+      "Dribbling": 76,
+      "Teknik": 75
+    },
+    "potansiyel": 72,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Jack Kane",
+    "kulup": "Kocaelispor",
+    "yas": 30,
+    "mevki": "Kaleci",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Kurtarış": 70,
+      "Refleks": 75,
+      "Pozisyon Alma": 76
+    },
+    "potansiyel": 70,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Kyle Grealish",
+    "kulup": "Peterborough United",
+    "yas": 27,
+    "mevki": "Orta Saha",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Pas": 73,
+      "Dribbling": 73,
+      "Teknik": 80
+    },
+    "potansiyel": 73,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Marcus Kane",
+    "kulup": "Goiás",
+    "yas": 28,
+    "mevki": "Kaleci",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Kurtarış": 79,
+      "Refleks": 79,
+      "Pozisyon Alma": 75
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Kaan Demir",
+    "kulup": "Manisa FK",
+    "yas": 31,
+    "mevki": "Kaleci",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Kurtarış": 79,
+      "Refleks": 78,
+      "Pozisyon Alma": 77
+    },
+    "potansiyel": 74,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Alessandro Ricci",
+    "kulup": "Gençlerbirliği",
+    "yas": 32,
+    "mevki": "Defans",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 72,
+      "Güç": 76
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Marcus Bellinger",
+    "kulup": "Tuzlaspor",
+    "yas": 31,
+    "mevki": "Orta Saha",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Pas": 70,
+      "Dribbling": 72,
+      "Teknik": 72
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Giorgio Romano",
+    "kulup": "Tuzlaspor",
+    "yas": 31,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 79,
+      "Refleks": 74,
+      "Pozisyon Alma": 74
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Jude Smith",
+    "kulup": "Rotherham United",
+    "yas": 30,
+    "mevki": "Kaleci",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Kurtarış": 72,
+      "Refleks": 71,
+      "Pozisyon Alma": 72
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Can Kaya",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 78,
+      "Dribbling": 78,
+      "Teknik": 79
+    },
+    "potansiyel": 75,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Giovanni Conti",
+    "kulup": "Go Ahead Eagles",
+    "yas": 27,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 75,
+      "Refleks": 78,
+      "Pozisyon Alma": 74
+    },
+    "potansiyel": 75,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Kaan Kılıçsoy",
+    "kulup": "Erzurumspor FK",
+    "yas": 30,
+    "mevki": "Defans",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 79,
+      "Güç": 79
+    },
+    "potansiyel": 72,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Barış Aktürkoğlu",
+    "kulup": "Stoke City",
+    "yas": 28,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 74,
+      "Dribbling": 75,
+      "Teknik": 78
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Nicolo Barella",
+    "kulup": "Fortaleza",
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Müdahale": 73,
+      "Pozisyon Alma": 72,
+      "Güç": 78
+    },
+    "potansiyel": 75,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Jamal Schulz",
+    "kulup": "Altay",
+    "yas": 31,
+    "mevki": "Kaleci",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 79,
+      "Refleks": 72,
+      "Pozisyon Alma": 79
+    },
+    "potansiyel": 71,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Rodri Ramos",
+    "kulup": "Charlton Athletic",
+    "yas": 30,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 76,
+      "Pozisyon Alma": 72,
+      "Güç": 79
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Gavi Yamal",
+    "kulup": "Strasbourg",
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Pas": 72,
+      "Dribbling": 80,
+      "Teknik": 80
+    },
+    "potansiyel": 71,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Florian Wirtz",
+    "kulup": null,
+    "yas": 30,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 72,
+      "Pozisyon Alma": 75,
+      "Güç": 70
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Pedri Garcia",
+    "kulup": "Huddersfield Town",
+    "yas": 30,
+    "mevki": "Kaleci",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 80,
+      "Refleks": 76,
+      "Pozisyon Alma": 78
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Emre Akgün",
+    "kulup": "Excelsior",
+    "yas": 31,
+    "mevki": "Defans",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Müdahale": 76,
+      "Pozisyon Alma": 76,
+      "Güç": 70
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Marcus Jones",
+    "kulup": "Bolton Wanderers",
+    "yas": 30,
+    "mevki": "Kaleci",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Kurtarış": 80,
+      "Refleks": 73,
+      "Pozisyon Alma": 80
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Oğuzhan Akgün",
+    "kulup": "Empoli",
+    "yas": 31,
+    "mevki": "Kaleci",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Kurtarış": 72,
+      "Refleks": 76,
+      "Pozisyon Alma": 76
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Harry Stones",
+    "kulup": "Boluspor",
+    "yas": 31,
+    "mevki": "Kaleci",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Kurtarış": 76,
+      "Refleks": 75,
+      "Pozisyon Alma": 74
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Oğuzhan Çelik",
+    "kulup": "Konyaspor",
+    "yas": 28,
+    "mevki": "Kaleci",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Kurtarış": 80,
+      "Refleks": 76,
+      "Pozisyon Alma": 70
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Rodri Torres",
+    "kulup": "Altay",
+    "yas": 27,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 80,
+      "Pozisyon Alma": 72,
+      "Güç": 72
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Semih Aktürkoğlu",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Kaleci",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Kurtarış": 71,
+      "Refleks": 71,
+      "Pozisyon Alma": 73
+    },
+    "potansiyel": 70,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Semih Güler",
+    "kulup": "Stoke City",
+    "yas": 31,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 79,
+      "Dribbling": 76,
+      "Teknik": 77
+    },
+    "potansiyel": 72,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Jack Kane",
+    "kulup": null,
+    "yas": 28,
+    "mevki": "Defans",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 73,
+      "Güç": 72
+    },
+    "potansiyel": 73,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Alessandro Gallo",
+    "kulup": "FC Lorient",
+    "yas": 31,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 73,
+      "Refleks": 80,
+      "Pozisyon Alma": 77
+    },
+    "potansiyel": 72,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Rodri Gonzalez",
+    "kulup": "Eyüpspor",
+    "yas": 32,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 76,
+      "Pozisyon Alma": 75,
+      "Güç": 71
+    },
+    "potansiyel": 75,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Giorgio Donnarumma",
+    "kulup": "Şanlıurfaspor",
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Pas": 71,
+      "Dribbling": 75,
+      "Teknik": 74
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Kyle Kane",
+    "kulup": "Blackburn Rovers",
+    "yas": 30,
+    "mevki": "Kaleci",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Kurtarış": 76,
+      "Refleks": 73,
+      "Pozisyon Alma": 79
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Pedri Ramos",
+    "kulup": "Birmingham City",
+    "yas": 28,
+    "mevki": "Orta Saha",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Pas": 77,
+      "Dribbling": 73,
+      "Teknik": 75
+    },
+    "potansiyel": 72,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Marco Rodriguez",
+    "kulup": "Ümraniyespor",
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Pas": 77,
+      "Dribbling": 73,
+      "Teknik": 75
+    },
+    "potansiyel": 70,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Phil Kane",
+    "kulup": "Preston North End",
+    "yas": 31,
+    "mevki": "Defans",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Müdahale": 72,
+      "Pozisyon Alma": 75,
+      "Güç": 71
+    },
+    "potansiyel": 70,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Yusuf Aktürkoğlu",
+    "kulup": null,
+    "yas": 32,
+    "mevki": "Defans",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Müdahale": 71,
+      "Pozisyon Alma": 75,
+      "Güç": 76
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Alvaro Rodriguez",
+    "kulup": null,
+    "yas": 27,
+    "mevki": "Kaleci",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 73,
+      "Refleks": 76,
+      "Pozisyon Alma": 77
+    },
+    "potansiyel": 74,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Kaan Kılıçsoy",
+    "kulup": "Çaykur Rizespor",
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 80,
+      "Dribbling": 75,
+      "Teknik": 75
+    },
+    "potansiyel": 74,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Harry Saka",
+    "kulup": "Wigan Athletic",
+    "yas": 29,
+    "mevki": "Kaleci",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Kurtarış": 79,
+      "Refleks": 71,
+      "Pozisyon Alma": 72
+    },
+    "potansiyel": 72,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Oğuzhan Çelik",
+    "kulup": "Sheffield Wednesday",
+    "yas": 30,
+    "mevki": "Kaleci",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Kurtarış": 72,
+      "Refleks": 77,
+      "Pozisyon Alma": 78
+    },
+    "potansiyel": 75,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Alvaro Rodriguez",
+    "kulup": "PEC Zwolle",
+    "yas": 27,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 80,
+      "Güç": 79
+    },
+    "potansiyel": 73,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Dani Lopez",
+    "kulup": "Reading",
+    "yas": 27,
+    "mevki": "Orta Saha",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Pas": 71,
+      "Dribbling": 71,
+      "Teknik": 76
+    },
+    "potansiyel": 74,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Oğuzhan Demir",
+    "kulup": "Adanaspor",
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 78,
+      "Güç": 72
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Manuel Musiala",
+    "kulup": "Erzurumspor FK",
+    "yas": 27,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 76,
+      "Pozisyon Alma": 75,
+      "Güç": 73
+    },
+    "potansiyel": 74,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Leroy Musiala",
+    "kulup": "Wigan Athletic",
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 72,
+      "Pozisyon Alma": 71,
+      "Güç": 75
+    },
+    "potansiyel": 72,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Alessandro Barella",
+    "kulup": null,
+    "yas": 32,
+    "mevki": "Orta Saha",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Pas": 73,
+      "Dribbling": 76,
+      "Teknik": 80
+    },
+    "potansiyel": 70,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Can Öztürk",
+    "kulup": null,
+    "yas": 31,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 74,
+      "Dribbling": 71,
+      "Teknik": 77
+    },
+    "potansiyel": 70,
+    "gorunurKarakter": [
+      "Sadik",
+      "Caliskan"
+    ],
+    "motivasyon": "Sadakat"
+  },
+  {
+    "isim": "Sander Sorloth",
+    "kulup": "Fulham",
+    "yas": 30,
+    "mevki": "Kaleci",
+    "ulke": "Norveç",
+    "yetenekSkorlari": {
+      "Kurtarış": 80,
+      "Refleks": 82,
+      "Pozisyon Alma": 79
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Zlatan Kulusevski",
+    "kulup": "São Paulo",
+    "yas": 26,
+    "mevki": "Kanat",
+    "ulke": "Isvec",
+    "yetenekSkorlari": {
+      "Hız": 82,
+      "Dribbling": 78,
+      "Orta Yapma": 79
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Olivier Dubois",
+    "kulup": "West Ham United",
+    "yas": 25,
+    "mevki": "Kaleci",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Kurtarış": 79,
+      "Refleks": 82,
+      "Pozisyon Alma": 77
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Yusuf Kılıçsoy",
+    "kulup": "VfL Wolfsburg",
+    "yas": 29,
+    "mevki": "Kanat",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Hız": 79,
+      "Dribbling": 79,
+      "Orta Yapma": 78
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Emre Demir",
+    "kulup": null,
+    "yas": 26,
+    "mevki": "Kaleci",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Kurtarış": 77,
+      "Refleks": 82,
+      "Pozisyon Alma": 80
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "John Foden",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Kaleci",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Kurtarış": 77,
+      "Refleks": 80,
+      "Pozisyon Alma": 75
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Alessandro Chiesa",
+    "kulup": "FC Köln",
+    "yas": 30,
+    "mevki": "Kanat",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Hız": 79,
+      "Dribbling": 76,
+      "Orta Yapma": 79
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Kang-In Hwang",
+    "kulup": "Fluminense",
+    "yas": 30,
+    "mevki": "Defans",
+    "ulke": "Güney Kore",
+    "yetenekSkorlari": {
+      "Müdahale": 77,
+      "Pozisyon Alma": 80,
+      "Güç": 82
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Angel Fernandez",
+    "kulup": "Sassuolo",
+    "yas": 27,
+    "mevki": "Orta Saha",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Pas": 75,
+      "Dribbling": 82,
+      "Teknik": 81
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Dejan Olsen",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Isvec",
+    "yetenekSkorlari": {
+      "Müdahale": 77,
+      "Pozisyon Alma": 82,
+      "Güç": 82
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Emiliano Martinez",
+    "kulup": "FC Köln",
+    "yas": 25,
+    "mevki": "Defans",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Müdahale": 82,
+      "Pozisyon Alma": 82,
+      "Güç": 77
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Emiliano Alvarez",
+    "kulup": "Çaykur Rizespor",
+    "yas": 27,
+    "mevki": "Orta Saha",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Pas": 82,
+      "Dribbling": 77,
+      "Teknik": 75
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Vinicius Pereira",
+    "kulup": "Union Berlin",
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 82,
+      "Dribbling": 80,
+      "Teknik": 76
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Manuel Kimmich",
+    "kulup": "Kocaelispor",
+    "yas": 27,
+    "mevki": "Orta Saha",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Pas": 78,
+      "Dribbling": 76,
+      "Teknik": 76
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Dejan Kulusevski",
+    "kulup": "Leicester City",
+    "yas": 26,
+    "mevki": "Orta Saha",
+    "ulke": "Isvec",
+    "yetenekSkorlari": {
+      "Pas": 77,
+      "Dribbling": 80,
+      "Teknik": 79
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Semih Şahin",
+    "kulup": "OGC Nice",
+    "yas": 30,
+    "mevki": "Forvet",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Bitiricilik": 79,
+      "Hız": 75,
+      "Güç": 77
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Ui-Jo Kim",
+    "kulup": "Internacional",
+    "yas": 26,
+    "mevki": "Kaleci",
+    "ulke": "Güney Kore",
+    "yetenekSkorlari": {
+      "Kurtarış": 75,
+      "Refleks": 78,
+      "Pozisyon Alma": 81
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Kevin Vertonghen",
+    "kulup": "Nottingham Forest",
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Müdahale": 81,
+      "Pozisyon Alma": 77,
+      "Güç": 75
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Savio Roque",
+    "kulup": "San Lorenzo",
+    "yas": 25,
+    "mevki": "Defans",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Müdahale": 76,
+      "Pozisyon Alma": 77,
+      "Güç": 78
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Dries Mertens",
+    "kulup": "VfL Wolfsburg",
+    "yas": 30,
+    "mevki": "Defans",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 76,
+      "Güç": 79
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Milan Borjan",
+    "kulup": null,
+    "yas": 27,
+    "mevki": "Kaleci",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Kurtarış": 81,
+      "Refleks": 78,
+      "Pozisyon Alma": 80
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Paulo Messi",
+    "kulup": "Salernitana",
+    "yas": 28,
+    "mevki": "Kanat",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Hız": 80,
+      "Dribbling": 77,
+      "Orta Yapma": 78
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Grzegorz Krychowiak",
+    "kulup": "Valencia CF",
+    "yas": 29,
+    "mevki": "Forvet",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 80,
+      "Hız": 77,
+      "Güç": 81
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Sandro Romano",
+    "kulup": "Beşiktaş",
+    "yas": 30,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 82,
+      "Refleks": 80,
+      "Pozisyon Alma": 78
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Daley Dumfries",
+    "kulup": "Moreirense FC",
+    "yas": 27,
+    "mevki": "Defans",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Müdahale": 82,
+      "Pozisyon Alma": 77,
+      "Güç": 81
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Can Öztürk",
+    "kulup": "FC Augsburg",
+    "yas": 26,
+    "mevki": "Forvet",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Bitiricilik": 78,
+      "Hız": 76,
+      "Güç": 76
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Atiba Larin",
+    "kulup": "São Paulo",
+    "yas": 29,
+    "mevki": "Forvet",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Bitiricilik": 80,
+      "Hız": 79,
+      "Güç": 78
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Semih Kılıçsoy",
+    "kulup": "Girona FC",
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 79,
+      "Dribbling": 76,
+      "Teknik": 81
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Wojciech Krychowiak",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Pas": 75,
+      "Dribbling": 75,
+      "Teknik": 82
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Trezeguet Hamed",
+    "kulup": null,
+    "yas": 28,
+    "mevki": "Defans",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Müdahale": 80,
+      "Pozisyon Alma": 79,
+      "Güç": 79
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Pierre-Emile Kjaer",
+    "kulup": "Luton Town",
+    "yas": 30,
+    "mevki": "Orta Saha",
+    "ulke": "Danimarka",
+    "yetenekSkorlari": {
+      "Pas": 79,
+      "Dribbling": 79,
+      "Teknik": 75
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Frenkie Simons",
+    "kulup": "SC Freiburg",
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Müdahale": 81,
+      "Pozisyon Alma": 79,
+      "Güç": 81
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Hakim Amrabat",
+    "kulup": "Corinthians",
+    "yas": 25,
+    "mevki": "Kaleci",
+    "ulke": "Fas",
+    "yetenekSkorlari": {
+      "Kurtarış": 81,
+      "Refleks": 76,
+      "Pozisyon Alma": 80
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Mohamed Hamed",
+    "kulup": null,
+    "yas": 27,
+    "mevki": "Defans",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Müdahale": 79,
+      "Pozisyon Alma": 75,
+      "Güç": 80
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Stephen Davies",
+    "kulup": "Real Betis",
+    "yas": 27,
+    "mevki": "Forvet",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Bitiricilik": 79,
+      "Hız": 76,
+      "Güç": 76
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Gabriel Alves",
+    "kulup": "FC Twente",
+    "yas": 29,
+    "mevki": "Kanat",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Hız": 78,
+      "Dribbling": 78,
+      "Orta Yapma": 80
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Olivier Zaire-Emery",
+    "kulup": "Rayo Vallecano",
+    "yas": 25,
+    "mevki": "Kaleci",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Kurtarış": 78,
+      "Refleks": 80,
+      "Pozisyon Alma": 76
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Trezeguet Hegazi",
+    "kulup": "Aston Villa",
+    "yas": 28,
+    "mevki": "Kanat",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Hız": 79,
+      "Dribbling": 76,
+      "Orta Yapma": 80
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Marcus Smith",
+    "kulup": "Athletic Bilbao",
+    "yas": 28,
+    "mevki": "Forvet",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Bitiricilik": 78,
+      "Hız": 80,
+      "Güç": 81
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Hee-Chan Son",
+    "kulup": "Almería",
+    "yas": 30,
+    "mevki": "Kanat",
+    "ulke": "Güney Kore",
+    "yetenekSkorlari": {
+      "Hız": 79,
+      "Dribbling": 75,
+      "Orta Yapma": 76
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Leonel Mac Allister",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Müdahale": 77,
+      "Pozisyon Alma": 81,
+      "Güç": 78
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Jan Hazard",
+    "kulup": "Boavista FC",
+    "yas": 26,
+    "mevki": "Kanat",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Hız": 79,
+      "Dribbling": 80,
+      "Orta Yapma": 79
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Victor Isak",
+    "kulup": null,
+    "yas": 30,
+    "mevki": "Kanat",
+    "ulke": "Isvec",
+    "yetenekSkorlari": {
+      "Hız": 78,
+      "Dribbling": 75,
+      "Orta Yapma": 77
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Semih Çelik",
+    "kulup": "Aston Villa",
+    "yas": 28,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 77,
+      "Dribbling": 81,
+      "Teknik": 76
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Matthijs van Dijk",
+    "kulup": "Athletic Bilbao",
+    "yas": 28,
+    "mevki": "Kanat",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Hız": 80,
+      "Dribbling": 81,
+      "Orta Yapma": 75
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Kasper Andersen",
+    "kulup": "Excelsior",
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Danimarka",
+    "yetenekSkorlari": {
+      "Müdahale": 76,
+      "Pozisyon Alma": 77,
+      "Güç": 78
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Matthijs Gakpo",
+    "kulup": "RCD Mallorca",
+    "yas": 30,
+    "mevki": "Orta Saha",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Pas": 76,
+      "Dribbling": 78,
+      "Teknik": 76
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Trezeguet Hassan",
+    "kulup": "Hellas Verona",
+    "yas": 27,
+    "mevki": "Orta Saha",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Pas": 82,
+      "Dribbling": 75,
+      "Teknik": 78
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Jonathan Eustaquio",
+    "kulup": "FC Augsburg",
+    "yas": 27,
+    "mevki": "Kaleci",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Kurtarış": 77,
+      "Refleks": 81,
+      "Pozisyon Alma": 75
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Florian Müller",
+    "kulup": "FC Metz",
+    "yas": 29,
+    "mevki": "Forvet",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 79,
+      "Hız": 79,
+      "Güç": 78
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Min-Jae Lee",
+    "kulup": "LOSC Lille",
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Güney Kore",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 76,
+      "Güç": 78
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Alexander Forsberg",
+    "kulup": "Valencia CF",
+    "yas": 28,
+    "mevki": "Defans",
+    "ulke": "Isvec",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 79,
+      "Güç": 77
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Trezeguet Hegazi",
+    "kulup": "TSG Hoffenheim",
+    "yas": 26,
+    "mevki": "Orta Saha",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Pas": 79,
+      "Dribbling": 78,
+      "Teknik": 80
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Pepe Dias",
+    "kulup": "PEC Zwolle",
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Pas": 81,
+      "Dribbling": 78,
+      "Teknik": 78
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Florian Schulz",
+    "kulup": "Salernitana",
+    "yas": 29,
+    "mevki": "Kaleci",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 77,
+      "Refleks": 81,
+      "Pozisyon Alma": 76
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Nico Yamal",
+    "kulup": "SC Freiburg",
+    "yas": 28,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 82,
+      "Güç": 76
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Alessandro Tonali",
+    "kulup": "MKE Ankaragücü",
+    "yas": 25,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 81,
+      "Refleks": 80,
+      "Pozisyon Alma": 75
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Dejan Ibrahimovic",
+    "kulup": "Casa Pia AC",
+    "yas": 30,
+    "mevki": "Forvet",
+    "ulke": "Isvec",
+    "yetenekSkorlari": {
+      "Bitiricilik": 78,
+      "Hız": 79,
+      "Güç": 75
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Antoine Robert",
+    "kulup": "Bolton Wanderers",
+    "yas": 25,
+    "mevki": "Kanat",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Hız": 75,
+      "Dribbling": 75,
+      "Orta Yapma": 82
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Andrea Ricci",
+    "kulup": "Cádiz CF",
+    "yas": 25,
+    "mevki": "Defans",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 75,
+      "Güç": 77
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Rasmus Andersen",
+    "kulup": "Hatayspor",
+    "yas": 30,
+    "mevki": "Kaleci",
+    "ulke": "Danimarka",
+    "yetenekSkorlari": {
+      "Kurtarış": 78,
+      "Refleks": 75,
+      "Pozisyon Alma": 77
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Joachim Hojlund",
+    "kulup": "Stade Brestois 29",
+    "yas": 25,
+    "mevki": "Kanat",
+    "ulke": "Danimarka",
+    "yetenekSkorlari": {
+      "Hız": 80,
+      "Dribbling": 82,
+      "Orta Yapma": 81
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Matteo Ricci",
+    "kulup": "Athletico Paranaense",
+    "yas": 30,
+    "mevki": "Kanat",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Hız": 78,
+      "Dribbling": 77,
+      "Orta Yapma": 78
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Min-Jae Hwang",
+    "kulup": "Excelsior",
+    "yas": 27,
+    "mevki": "Kanat",
+    "ulke": "Güney Kore",
+    "yetenekSkorlari": {
+      "Hız": 75,
+      "Dribbling": 77,
+      "Orta Yapma": 76
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Jan Courtois",
+    "kulup": "Fenerbahçe",
+    "yas": 29,
+    "mevki": "Kanat",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Hız": 75,
+      "Dribbling": 76,
+      "Orta Yapma": 80
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Virgil Dumfries",
+    "kulup": "Crystal Palace",
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 80,
+      "Güç": 75
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Lamine Gonzalez",
+    "kulup": "NEC Nijmegen",
+    "yas": 25,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 81,
+      "Güç": 80
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Lamine Gonzalez",
+    "kulup": "Moreirense FC",
+    "yas": 30,
+    "mevki": "Forvet",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 78,
+      "Hız": 80,
+      "Güç": 80
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Jae-Sung Lee",
+    "kulup": null,
+    "yas": 25,
+    "mevki": "Kaleci",
+    "ulke": "Güney Kore",
+    "yetenekSkorlari": {
+      "Kurtarış": 77,
+      "Refleks": 81,
+      "Pozisyon Alma": 76
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Ahmed Sobhi",
+    "kulup": "LOSC Lille",
+    "yas": 27,
+    "mevki": "Kaleci",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Kurtarış": 76,
+      "Refleks": 78,
+      "Pozisyon Alma": 76
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Ramadan Mohamed",
+    "kulup": "SC Freiburg",
+    "yas": 30,
+    "mevki": "Forvet",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Bitiricilik": 76,
+      "Hız": 78,
+      "Güç": 77
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Jan Lewandowski",
+    "kulup": null,
+    "yas": 26,
+    "mevki": "Kaleci",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Kurtarış": 75,
+      "Refleks": 77,
+      "Pozisyon Alma": 75
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Joachim Eriksen",
+    "kulup": null,
+    "yas": 30,
+    "mevki": "Defans",
+    "ulke": "Danimarka",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 80,
+      "Güç": 79
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Can Çelik",
+    "kulup": "Konyaspor",
+    "yas": 25,
+    "mevki": "Kanat",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Hız": 78,
+      "Dribbling": 81,
+      "Orta Yapma": 79
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Emre Güler",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Müdahale": 82,
+      "Pozisyon Alma": 82,
+      "Güç": 79
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Jens Petter Sorloth",
+    "kulup": "VfB Stuttgart",
+    "yas": 28,
+    "mevki": "Kaleci",
+    "ulke": "Norveç",
+    "yetenekSkorlari": {
+      "Kurtarış": 81,
+      "Refleks": 81,
+      "Pozisyon Alma": 81
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Ui-Jo Hwang",
+    "kulup": "Stade Rennais",
+    "yas": 30,
+    "mevki": "Kanat",
+    "ulke": "Güney Kore",
+    "yetenekSkorlari": {
+      "Hız": 82,
+      "Dribbling": 76,
+      "Orta Yapma": 81
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Marco Gallo",
+    "kulup": "West Ham United",
+    "yas": 28,
+    "mevki": "Kaleci",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Kurtarış": 75,
+      "Refleks": 82,
+      "Pozisyon Alma": 77
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Manuel Wagner",
+    "kulup": "Hatayspor",
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 78,
+      "Güç": 82
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Jonathan Larin",
+    "kulup": "SC Freiburg",
+    "yas": 28,
+    "mevki": "Defans",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Müdahale": 81,
+      "Pozisyon Alma": 78,
+      "Güç": 81
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Pierre-Emile Kjaer",
+    "kulup": "FC Köln",
+    "yas": 25,
+    "mevki": "Kaleci",
+    "ulke": "Danimarka",
+    "yetenekSkorlari": {
+      "Kurtarış": 75,
+      "Refleks": 77,
+      "Pozisyon Alma": 76
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Vinicius Junior",
+    "kulup": "Southampton",
+    "yas": 30,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 80,
+      "Hız": 79,
+      "Güç": 76
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Gavi Martinez",
+    "kulup": null,
+    "yas": 30,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 79,
+      "Pozisyon Alma": 81,
+      "Güç": 80
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Rodri Perez",
+    "kulup": "Independiente",
+    "yas": 27,
+    "mevki": "Kanat",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Hız": 80,
+      "Dribbling": 77,
+      "Orta Yapma": 79
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Yassine Bounou",
+    "kulup": null,
+    "yas": 30,
+    "mevki": "Kanat",
+    "ulke": "Fas",
+    "yetenekSkorlari": {
+      "Hız": 77,
+      "Dribbling": 75,
+      "Orta Yapma": 77
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Ramadan Salah",
+    "kulup": "VfL Wolfsburg",
+    "yas": 28,
+    "mevki": "Defans",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Müdahale": 80,
+      "Pozisyon Alma": 78,
+      "Güç": 80
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Gabriel Lima",
+    "kulup": "FC Lorient",
+    "yas": 30,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 76,
+      "Dribbling": 79,
+      "Teknik": 79
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Memphis de Jong",
+    "kulup": "Vélez Sarsfield",
+    "yas": 28,
+    "mevki": "Defans",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Müdahale": 79,
+      "Pozisyon Alma": 79,
+      "Güç": 82
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Savio Junior",
+    "kulup": "Rosario Central",
+    "yas": 26,
+    "mevki": "Forvet",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 79,
+      "Hız": 81,
+      "Güç": 76
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Leroy Wagner",
+    "kulup": "Las Palmas",
+    "yas": 25,
+    "mevki": "Kaleci",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 79,
+      "Refleks": 76,
+      "Pozisyon Alma": 80
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Florian Müller",
+    "kulup": "Konyaspor",
+    "yas": 25,
+    "mevki": "Orta Saha",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Pas": 77,
+      "Dribbling": 78,
+      "Teknik": 76
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Antoine Giroud",
+    "kulup": "Leeds United",
+    "yas": 27,
+    "mevki": "Forvet",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Bitiricilik": 77,
+      "Hız": 76,
+      "Güç": 76
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Sandro Ricci",
+    "kulup": "Fenerbahçe",
+    "yas": 29,
+    "mevki": "Orta Saha",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Pas": 81,
+      "Dribbling": 78,
+      "Teknik": 77
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Matthijs Blind",
+    "kulup": "Sivasspor",
+    "yas": 29,
+    "mevki": "Defans",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Müdahale": 82,
+      "Pozisyon Alma": 79,
+      "Güç": 77
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Ramadan Hegazi",
+    "kulup": null,
+    "yas": 27,
+    "mevki": "Kaleci",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Kurtarış": 75,
+      "Refleks": 79,
+      "Pozisyon Alma": 81
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Ui-Jo Lee",
+    "kulup": "Estoril Praia",
+    "yas": 29,
+    "mevki": "Kanat",
+    "ulke": "Güney Kore",
+    "yetenekSkorlari": {
+      "Hız": 77,
+      "Dribbling": 79,
+      "Orta Yapma": 80
+    },
+    "potansiyel": 77,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Angel Mac Allister",
+    "kulup": "PEC Zwolle",
+    "yas": 25,
+    "mevki": "Kaleci",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Kurtarış": 81,
+      "Refleks": 81,
+      "Pozisyon Alma": 78
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Nico Sanchez",
+    "kulup": null,
+    "yas": 30,
+    "mevki": "Orta Saha",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Pas": 79,
+      "Dribbling": 80,
+      "Teknik": 78
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Giovanni Barella",
+    "kulup": "MKE Ankaragücü",
+    "yas": 27,
+    "mevki": "Defans",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 76,
+      "Güç": 78
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Kerem Yılmaz",
+    "kulup": "Hull City",
+    "yas": 29,
+    "mevki": "Kanat",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Hız": 80,
+      "Dribbling": 76,
+      "Orta Yapma": 78
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Emre Yılmaz",
+    "kulup": "Alanyaspor",
+    "yas": 29,
+    "mevki": "Kaleci",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Kurtarış": 79,
+      "Refleks": 75,
+      "Pozisyon Alma": 81
+    },
+    "potansiyel": 76,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Piotr Krychowiak",
+    "kulup": "Crystal Palace",
+    "yas": 28,
+    "mevki": "Defans",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Müdahale": 80,
+      "Pozisyon Alma": 79,
+      "Güç": 78
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Kevin Alderweireld",
+    "kulup": "Estrela da Amadora",
+    "yas": 25,
+    "mevki": "Kaleci",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Kurtarış": 77,
+      "Refleks": 80,
+      "Pozisyon Alma": 81
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Mathys Martin",
+    "kulup": "Botafogo",
+    "yas": 27,
+    "mevki": "Kaleci",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Kurtarış": 80,
+      "Refleks": 76,
+      "Pozisyon Alma": 80
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Christian Hojlund",
+    "kulup": "Estudiantes",
+    "yas": 26,
+    "mevki": "Kanat",
+    "ulke": "Danimarka",
+    "yetenekSkorlari": {
+      "Hız": 76,
+      "Dribbling": 80,
+      "Orta Yapma": 76
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Wojciech Szczesny",
+    "kulup": "São Paulo",
+    "yas": 28,
+    "mevki": "Kaleci",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Kurtarış": 81,
+      "Refleks": 78,
+      "Pozisyon Alma": 75
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Marcus Bellinger",
+    "kulup": "Getafe CF",
+    "yas": 27,
+    "mevki": "Kaleci",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Kurtarış": 79,
+      "Refleks": 77,
+      "Pozisyon Alma": 82
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Sofyan Bounou",
+    "kulup": null,
+    "yas": 26,
+    "mevki": "Orta Saha",
+    "ulke": "Fas",
+    "yetenekSkorlari": {
+      "Pas": 77,
+      "Dribbling": 78,
+      "Teknik": 78
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Paulo Fernandez",
+    "kulup": "Moreirense FC",
+    "yas": 30,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Bitiricilik": 78,
+      "Hız": 79,
+      "Güç": 78
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Kasper Andersen",
+    "kulup": null,
+    "yas": 29,
+    "mevki": "Forvet",
+    "ulke": "Danimarka",
+    "yetenekSkorlari": {
+      "Bitiricilik": 80,
+      "Hız": 77,
+      "Güç": 81
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Thiago Alves",
+    "kulup": "Cuiabá",
+    "yas": 26,
+    "mevki": "Kanat",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Hız": 78,
+      "Dribbling": 77,
+      "Orta Yapma": 81
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Sander Hauge",
+    "kulup": null,
+    "yas": 30,
+    "mevki": "Kanat",
+    "ulke": "Norveç",
+    "yetenekSkorlari": {
+      "Hız": 79,
+      "Dribbling": 81,
+      "Orta Yapma": 80
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Ivan Gvardiol",
+    "kulup": "Excelsior",
+    "yas": 27,
+    "mevki": "Forvet",
+    "ulke": "Hırvatistan",
+    "yetenekSkorlari": {
+      "Bitiricilik": 75,
+      "Hız": 77,
+      "Güç": 82
+    },
+    "potansiyel": 79,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Gavi Rodriguez",
+    "kulup": null,
+    "yas": 26,
+    "mevki": "Kaleci",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 76,
+      "Refleks": 80,
+      "Pozisyon Alma": 79
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Grzegorz Szczesny",
+    "kulup": "Everton",
+    "yas": 28,
+    "mevki": "Forvet",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 77,
+      "Hız": 82,
+      "Güç": 77
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Antoine Dubois",
+    "kulup": "Leeds United",
+    "yas": 25,
+    "mevki": "Kaleci",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Kurtarış": 82,
+      "Refleks": 81,
+      "Pozisyon Alma": 76
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Endrick Lima",
+    "kulup": "RC Lens",
+    "yas": 30,
+    "mevki": "Defans",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Müdahale": 76,
+      "Pozisyon Alma": 78,
+      "Güç": 80
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Joshua Havertz",
+    "kulup": "Crystal Palace",
+    "yas": 28,
+    "mevki": "Kaleci",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Kurtarış": 80,
+      "Refleks": 80,
+      "Pozisyon Alma": 76
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Xavi Depay",
+    "kulup": "América Mineiro",
+    "yas": 27,
+    "mevki": "Kaleci",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Kurtarış": 81,
+      "Refleks": 82,
+      "Pozisyon Alma": 81
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Eden Hazard",
+    "kulup": null,
+    "yas": 25,
+    "mevki": "Orta Saha",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Pas": 82,
+      "Dribbling": 81,
+      "Teknik": 79
+    },
+    "potansiyel": 78,
+    "gorunurKarakter": [
+      "Profesyonel"
+    ],
+    "motivasyon": "Istikrar"
+  },
+  {
+    "isim": "Hee-Chan Hwang",
+    "kulup": null,
+    "yas": 23,
+    "mevki": "Kanat",
+    "ulke": "Güney Kore",
+    "yetenekSkorlari": {
+      "Hız": 74,
+      "Dribbling": 75,
+      "Orta Yapma": 77
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Axel Alderweireld",
+    "kulup": null,
+    "yas": 22,
+    "mevki": "Defans",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 71,
+      "Güç": 78
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Matthijs Weghorst",
+    "kulup": null,
+    "yas": 22,
+    "mevki": "Defans",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 68,
+      "Güç": 70
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Joshua Schmidt",
+    "kulup": null,
+    "yas": 21,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 70,
+      "Pozisyon Alma": 70,
+      "Güç": 76
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Andrej Rakitic",
+    "kulup": "Swansea City",
+    "yas": 20,
+    "mevki": "Kanat",
+    "ulke": "Hırvatistan",
+    "yetenekSkorlari": {
+      "Hız": 72,
+      "Dribbling": 77,
+      "Orta Yapma": 74
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Victor Forsberg",
+    "kulup": null,
+    "yas": 23,
+    "mevki": "Defans",
+    "ulke": "Isvec",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 78,
+      "Güç": 73
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Pedri Martinez",
+    "kulup": "Newell's Old Boys",
+    "yas": 21,
+    "mevki": "Forvet",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 78,
+      "Hız": 72,
+      "Güç": 77
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Marcelo Kramaric",
+    "kulup": "Adanaspor",
+    "yas": 23,
+    "mevki": "Forvet",
+    "ulke": "Hırvatistan",
+    "yetenekSkorlari": {
+      "Bitiricilik": 78,
+      "Hız": 72,
+      "Güç": 72
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Hee-Chan Kim",
+    "kulup": "Plymouth Argyle",
+    "yas": 20,
+    "mevki": "Defans",
+    "ulke": "Güney Kore",
+    "yetenekSkorlari": {
+      "Müdahale": 69,
+      "Pozisyon Alma": 69,
+      "Güç": 77
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Joachim Kjaer",
+    "kulup": "SC Farense",
+    "yas": 23,
+    "mevki": "Kanat",
+    "ulke": "Danimarka",
+    "yetenekSkorlari": {
+      "Hız": 74,
+      "Dribbling": 77,
+      "Orta Yapma": 71
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Lucas Roque",
+    "kulup": "Hellas Verona",
+    "yas": 21,
+    "mevki": "Orta Saha",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Pas": 76,
+      "Dribbling": 71,
+      "Teknik": 68
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Ahmed Mohamed",
+    "kulup": "Charlton Athletic",
+    "yas": 21,
+    "mevki": "Forvet",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Bitiricilik": 73,
+      "Hız": 76,
+      "Güç": 70
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Axel Mertens",
+    "kulup": "Queens Park Rangers",
+    "yas": 23,
+    "mevki": "Orta Saha",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Pas": 72,
+      "Dribbling": 69,
+      "Teknik": 69
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Sergio Gonzalez",
+    "kulup": "Millwall",
+    "yas": 20,
+    "mevki": "Orta Saha",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Pas": 76,
+      "Dribbling": 71,
+      "Teknik": 76
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Jan Witsel",
+    "kulup": "Göztepe",
+    "yas": 23,
+    "mevki": "Defans",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 74,
+      "Güç": 76
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Alphonso Larin",
+    "kulup": "Barnsley",
+    "yas": 20,
+    "mevki": "Kanat",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Hız": 75,
+      "Dribbling": 70,
+      "Orta Yapma": 78
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Stephen Eustaquio",
+    "kulup": "Plymouth Argyle",
+    "yas": 22,
+    "mevki": "Forvet",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Bitiricilik": 74,
+      "Hız": 75,
+      "Güç": 73
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Virgil Blind",
+    "kulup": "Arouca",
+    "yas": 20,
+    "mevki": "Forvet",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Bitiricilik": 78,
+      "Hız": 68,
+      "Güç": 68
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Warren Mbappe",
+    "kulup": "Ümraniyespor",
+    "yas": 20,
+    "mevki": "Defans",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Müdahale": 77,
+      "Pozisyon Alma": 75,
+      "Güç": 72
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Matthijs Dumfries",
+    "kulup": "Göztepe",
+    "yas": 22,
+    "mevki": "Orta Saha",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Pas": 73,
+      "Dribbling": 78,
+      "Teknik": 78
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Sandro Donnarumma",
+    "kulup": null,
+    "yas": 21,
+    "mevki": "Defans",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Müdahale": 77,
+      "Pozisyon Alma": 72,
+      "Güç": 68
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Luka Modric",
+    "kulup": "Genoa",
+    "yas": 20,
+    "mevki": "Kanat",
+    "ulke": "Hırvatistan",
+    "yetenekSkorlari": {
+      "Hız": 78,
+      "Dribbling": 68,
+      "Orta Yapma": 68
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Dries De Bruyne",
+    "kulup": "Bodrum FK",
+    "yas": 21,
+    "mevki": "Orta Saha",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Pas": 76,
+      "Dribbling": 76,
+      "Teknik": 74
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Paulo Dybala",
+    "kulup": "İstanbulspor",
+    "yas": 22,
+    "mevki": "Kanat",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Hız": 78,
+      "Dribbling": 74,
+      "Orta Yapma": 75
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Stephen Hutchinson",
+    "kulup": "Vitesse",
+    "yas": 23,
+    "mevki": "Forvet",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Bitiricilik": 74,
+      "Hız": 71,
+      "Güç": 78
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Victor Kulusevski",
+    "kulup": null,
+    "yas": 23,
+    "mevki": "Kanat",
+    "ulke": "Isvec",
+    "yetenekSkorlari": {
+      "Hız": 77,
+      "Dribbling": 71,
+      "Orta Yapma": 71
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Thiago Lima",
+    "kulup": "Peterborough United",
+    "yas": 22,
+    "mevki": "Defans",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Müdahale": 72,
+      "Pozisyon Alma": 72,
+      "Güç": 75
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Sandro Gallo",
+    "kulup": "Reading",
+    "yas": 22,
+    "mevki": "Defans",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Müdahale": 74,
+      "Pozisyon Alma": 74,
+      "Güç": 72
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Alexander Odegaard",
+    "kulup": null,
+    "yas": 21,
+    "mevki": "Defans",
+    "ulke": "Norveç",
+    "yetenekSkorlari": {
+      "Müdahale": 74,
+      "Pozisyon Alma": 76,
+      "Güç": 72
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Lamine Lopez",
+    "kulup": null,
+    "yas": 21,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 68,
+      "Pozisyon Alma": 72,
+      "Güç": 68
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Thibaut Witsel",
+    "kulup": "Bristol City",
+    "yas": 22,
+    "mevki": "Defans",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Müdahale": 69,
+      "Pozisyon Alma": 77,
+      "Güç": 69
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Ramadan Hegazi",
+    "kulup": "Wigan Athletic",
+    "yas": 21,
+    "mevki": "Kanat",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Hız": 75,
+      "Dribbling": 72,
+      "Orta Yapma": 76
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Jan Witsel",
+    "kulup": "Keçiörengücü",
+    "yas": 22,
+    "mevki": "Orta Saha",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Pas": 68,
+      "Dribbling": 77,
+      "Teknik": 70
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Piotr Lewandowski",
+    "kulup": "Bandırmaspor",
+    "yas": 22,
+    "mevki": "Defans",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Müdahale": 70,
+      "Pozisyon Alma": 68,
+      "Güç": 72
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Thomas Havertz",
+    "kulup": "Plymouth Argyle",
+    "yas": 22,
+    "mevki": "Orta Saha",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Pas": 76,
+      "Dribbling": 76,
+      "Teknik": 76
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Mahmoud Salah",
+    "kulup": "Konyaspor",
+    "yas": 20,
+    "mevki": "Orta Saha",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Pas": 78,
+      "Dribbling": 70,
+      "Teknik": 75
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Memphis van Dijk",
+    "kulup": "RCD Mallorca",
+    "yas": 21,
+    "mevki": "Defans",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Müdahale": 74,
+      "Pozisyon Alma": 71,
+      "Güç": 73
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Grzegorz Szczesny",
+    "kulup": "Boluspor",
+    "yas": 22,
+    "mevki": "Kanat",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Hız": 77,
+      "Dribbling": 70,
+      "Orta Yapma": 71
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Luca Barella",
+    "kulup": "İstanbulspor",
+    "yas": 20,
+    "mevki": "Forvet",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 75,
+      "Hız": 75,
+      "Güç": 74
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Jan Zielinski",
+    "kulup": "Huracán",
+    "yas": 22,
+    "mevki": "Defans",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Müdahale": 68,
+      "Pozisyon Alma": 72,
+      "Güç": 77
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Lamine Yamal",
+    "kulup": "Manisa FK",
+    "yas": 20,
+    "mevki": "Forvet",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 77,
+      "Hız": 69,
+      "Güç": 72
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Atiba Larin",
+    "kulup": "Blackburn Rovers",
+    "yas": 21,
+    "mevki": "Kanat",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Hız": 68,
+      "Dribbling": 73,
+      "Orta Yapma": 70
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Domagoj Brozovic",
+    "kulup": "Watford",
+    "yas": 21,
+    "mevki": "Defans",
+    "ulke": "Hırvatistan",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 68,
+      "Güç": 71
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Lucas Lima",
+    "kulup": "Werder Bremen",
+    "yas": 23,
+    "mevki": "Kanat",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Hız": 73,
+      "Dribbling": 68,
+      "Orta Yapma": 77
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Atiba Davies",
+    "kulup": "Stade Brestois 29",
+    "yas": 23,
+    "mevki": "Kanat",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Hız": 72,
+      "Dribbling": 75,
+      "Orta Yapma": 72
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Frenkie Dumfries",
+    "kulup": "Stade de Reims",
+    "yas": 23,
+    "mevki": "Defans",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Müdahale": 73,
+      "Pozisyon Alma": 73,
+      "Güç": 73
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Marco Sanchez",
+    "kulup": "Bristol City",
+    "yas": 23,
+    "mevki": "Forvet",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 76,
+      "Hız": 73,
+      "Güç": 73
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Alexis Fernandez",
+    "kulup": "Stade de Reims",
+    "yas": 20,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Bitiricilik": 69,
+      "Hız": 74,
+      "Güç": 75
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Memphis Depay",
+    "kulup": null,
+    "yas": 23,
+    "mevki": "Orta Saha",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Pas": 78,
+      "Dribbling": 78,
+      "Teknik": 74
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Domagoj Rakitic",
+    "kulup": "İstanbulspor",
+    "yas": 20,
+    "mevki": "Kanat",
+    "ulke": "Hırvatistan",
+    "yetenekSkorlari": {
+      "Hız": 76,
+      "Dribbling": 77,
+      "Orta Yapma": 74
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Victor Kulusevski",
+    "kulup": "Erzurumspor FK",
+    "yas": 22,
+    "mevki": "Orta Saha",
+    "ulke": "Isvec",
+    "yetenekSkorlari": {
+      "Pas": 70,
+      "Dribbling": 70,
+      "Teknik": 74
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Matteo Ricci",
+    "kulup": "Altay",
+    "yas": 23,
+    "mevki": "Orta Saha",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Pas": 76,
+      "Dribbling": 76,
+      "Teknik": 75
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Angel Mac Allister",
+    "kulup": "Reading",
+    "yas": 20,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Bitiricilik": 72,
+      "Hız": 72,
+      "Güç": 75
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Memphis Simons",
+    "kulup": "Altay",
+    "yas": 23,
+    "mevki": "Forvet",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Bitiricilik": 77,
+      "Hız": 68,
+      "Güç": 70
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Kristoffer Odegaard",
+    "kulup": "Birmingham City",
+    "yas": 23,
+    "mevki": "Defans",
+    "ulke": "Norveç",
+    "yetenekSkorlari": {
+      "Müdahale": 71,
+      "Pozisyon Alma": 73,
+      "Güç": 73
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Jan Lukaku",
+    "kulup": "Coritiba",
+    "yas": 21,
+    "mevki": "Forvet",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Bitiricilik": 78,
+      "Hız": 70,
+      "Güç": 68
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Lautaro Messi",
+    "kulup": "FC Volendam",
+    "yas": 21,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Bitiricilik": 75,
+      "Hız": 71,
+      "Güç": 73
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Kevin Hazard",
+    "kulup": "Şanlıurfaspor",
+    "yas": 21,
+    "mevki": "Orta Saha",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Pas": 68,
+      "Dribbling": 71,
+      "Teknik": 73
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Robert Bednarek",
+    "kulup": "Manisa FK",
+    "yas": 20,
+    "mevki": "Forvet",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 78,
+      "Hız": 74,
+      "Güç": 75
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Felipe Alves",
+    "kulup": "Las Palmas",
+    "yas": 20,
+    "mevki": "Defans",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Müdahale": 69,
+      "Pozisyon Alma": 76,
+      "Güç": 77
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Kylian Mbappe",
+    "kulup": "Oxford United",
+    "yas": 22,
+    "mevki": "Kanat",
+    "ulke": "Fransa",
+    "yetenekSkorlari": {
+      "Hız": 70,
+      "Dribbling": 71,
+      "Orta Yapma": 77
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Min-Jae Lee",
+    "kulup": "Rio Ave FC",
+    "yas": 22,
+    "mevki": "Orta Saha",
+    "ulke": "Güney Kore",
+    "yetenekSkorlari": {
+      "Pas": 74,
+      "Dribbling": 75,
+      "Teknik": 73
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Robin Olsen",
+    "kulup": null,
+    "yas": 22,
+    "mevki": "Forvet",
+    "ulke": "Isvec",
+    "yetenekSkorlari": {
+      "Bitiricilik": 71,
+      "Hız": 76,
+      "Güç": 72
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Lamine Yamal",
+    "kulup": "Birmingham City",
+    "yas": 22,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 68,
+      "Pozisyon Alma": 71,
+      "Güç": 78
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Joao Ronaldo",
+    "kulup": "MKE Ankaragücü",
+    "yas": 23,
+    "mevki": "Forvet",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Bitiricilik": 75,
+      "Hız": 77,
+      "Güç": 68
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Thomas Wagner",
+    "kulup": "Mainz 05",
+    "yas": 20,
+    "mevki": "Defans",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 68,
+      "Güç": 71
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Paulo Gomez",
+    "kulup": "Burnley",
+    "yas": 20,
+    "mevki": "Forvet",
+    "ulke": "Arjantin",
+    "yetenekSkorlari": {
+      "Bitiricilik": 76,
+      "Hız": 70,
+      "Güç": 71
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Stephen Hutchinson",
+    "kulup": "Oxford United",
+    "yas": 22,
+    "mevki": "Defans",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Müdahale": 70,
+      "Pozisyon Alma": 77,
+      "Güç": 73
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Alphonso Eustaquio",
+    "kulup": null,
+    "yas": 21,
+    "mevki": "Defans",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Müdahale": 71,
+      "Pozisyon Alma": 72,
+      "Güç": 77
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Ahmed Sobhi",
+    "kulup": "Burnley",
+    "yas": 22,
+    "mevki": "Orta Saha",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Pas": 77,
+      "Dribbling": 74,
+      "Teknik": 70
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Florian Becker",
+    "kulup": "Frosinone",
+    "yas": 22,
+    "mevki": "Kanat",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Hız": 69,
+      "Dribbling": 72,
+      "Orta Yapma": 69
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Christian Eriksen",
+    "kulup": "Bodrum FK",
+    "yas": 20,
+    "mevki": "Forvet",
+    "ulke": "Danimarka",
+    "yetenekSkorlari": {
+      "Bitiricilik": 74,
+      "Hız": 75,
+      "Güç": 71
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Sergio Rodriguez",
+    "kulup": "MKE Ankaragücü",
+    "yas": 20,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 73,
+      "Güç": 76
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Oğuzhan Kılıçsoy",
+    "kulup": "Estrela da Amadora",
+    "yas": 20,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 69,
+      "Dribbling": 77,
+      "Teknik": 75
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Mert Çelik",
+    "kulup": "Blackpool",
+    "yas": 20,
+    "mevki": "Orta Saha",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Pas": 78,
+      "Dribbling": 71,
+      "Teknik": 74
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Adil Bounou",
+    "kulup": "Arouca",
+    "yas": 22,
+    "mevki": "Orta Saha",
+    "ulke": "Fas",
+    "yetenekSkorlari": {
+      "Pas": 74,
+      "Dribbling": 74,
+      "Teknik": 77
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Arda Yılmaz",
+    "kulup": "Osasuna",
+    "yas": 23,
+    "mevki": "Forvet",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Bitiricilik": 76,
+      "Hız": 75,
+      "Güç": 76
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Phil Smith",
+    "kulup": "Rotherham United",
+    "yas": 20,
+    "mevki": "Forvet",
+    "ulke": "Ingiltere",
+    "yetenekSkorlari": {
+      "Bitiricilik": 76,
+      "Hız": 77,
+      "Güç": 76
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Dries Alderweireld",
+    "kulup": null,
+    "yas": 23,
+    "mevki": "Orta Saha",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Pas": 71,
+      "Dribbling": 75,
+      "Teknik": 77
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Youssef Taarabt",
+    "kulup": "Şanlıurfaspor",
+    "yas": 22,
+    "mevki": "Kanat",
+    "ulke": "Fas",
+    "yetenekSkorlari": {
+      "Hız": 76,
+      "Dribbling": 74,
+      "Orta Yapma": 74
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Diogo Fernandes",
+    "kulup": "Giresunspor",
+    "yas": 22,
+    "mevki": "Kanat",
+    "ulke": "Portekiz",
+    "yetenekSkorlari": {
+      "Hız": 69,
+      "Dribbling": 73,
+      "Orta Yapma": 77
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Savio Felipe",
+    "kulup": "Boluspor",
+    "yas": 20,
+    "mevki": "Kanat",
+    "ulke": "Brezilya",
+    "yetenekSkorlari": {
+      "Hız": 70,
+      "Dribbling": 74,
+      "Orta Yapma": 77
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Marco Tonali",
+    "kulup": "Osasuna",
+    "yas": 21,
+    "mevki": "Kanat",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Hız": 73,
+      "Dribbling": 70,
+      "Orta Yapma": 72
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Mateo Gvardiol",
+    "kulup": "Sheffield Wednesday",
+    "yas": 22,
+    "mevki": "Orta Saha",
+    "ulke": "Hırvatistan",
+    "yetenekSkorlari": {
+      "Pas": 69,
+      "Dribbling": 72,
+      "Teknik": 78
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Simon Hojbjerg",
+    "kulup": "Huddersfield Town",
+    "yas": 20,
+    "mevki": "Orta Saha",
+    "ulke": "Danimarka",
+    "yetenekSkorlari": {
+      "Pas": 70,
+      "Dribbling": 71,
+      "Teknik": 76
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Emre Yılmaz",
+    "kulup": "Stade Brestois 29",
+    "yas": 23,
+    "mevki": "Defans",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Müdahale": 78,
+      "Pozisyon Alma": 71,
+      "Güç": 69
+    },
+    "potansiyel": 85,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Cody Bergwijn",
+    "kulup": "Blackpool",
+    "yas": 22,
+    "mevki": "Kanat",
+    "ulke": "Hollanda",
+    "yetenekSkorlari": {
+      "Hız": 70,
+      "Dribbling": 72,
+      "Orta Yapma": 78
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Dejan Lindelof",
+    "kulup": "Şanlıurfaspor",
+    "yas": 23,
+    "mevki": "Forvet",
+    "ulke": "Isvec",
+    "yetenekSkorlari": {
+      "Bitiricilik": 71,
+      "Hız": 78,
+      "Güç": 73
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Robert Milik",
+    "kulup": "Oxford United",
+    "yas": 20,
+    "mevki": "Forvet",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Bitiricilik": 75,
+      "Hız": 70,
+      "Güç": 68
+    },
+    "potansiyel": 84,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Luca Rossi",
+    "kulup": "Heracles Almelo",
+    "yas": 20,
+    "mevki": "Orta Saha",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Pas": 74,
+      "Dribbling": 72,
+      "Teknik": 71
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Jurgen Becker",
+    "kulup": null,
+    "yas": 20,
+    "mevki": "Orta Saha",
+    "ulke": "Almanya",
+    "yetenekSkorlari": {
+      "Pas": 75,
+      "Dribbling": 71,
+      "Teknik": 76
+    },
+    "potansiyel": 82,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Sandro Romano",
+    "kulup": "Boluspor",
+    "yas": 23,
+    "mevki": "Orta Saha",
+    "ulke": "Italya",
+    "yetenekSkorlari": {
+      "Pas": 77,
+      "Dribbling": 75,
+      "Teknik": 71
+    },
+    "potansiyel": 80,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Thibaut Witsel",
+    "kulup": null,
+    "yas": 21,
+    "mevki": "Forvet",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Bitiricilik": 73,
+      "Hız": 71,
+      "Güç": 74
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Wojciech Milik",
+    "kulup": "Antalyaspor",
+    "yas": 23,
+    "mevki": "Defans",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Müdahale": 75,
+      "Pozisyon Alma": 76,
+      "Güç": 77
+    },
+    "potansiyel": 86,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Grzegorz Bednarek",
+    "kulup": "Blackpool",
+    "yas": 21,
+    "mevki": "Defans",
+    "ulke": "Polonya",
+    "yetenekSkorlari": {
+      "Müdahale": 71,
+      "Pozisyon Alma": 69,
+      "Güç": 73
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Dani Torres",
+    "kulup": "Bahia",
+    "yas": 23,
+    "mevki": "Defans",
+    "ulke": "Ispanya",
+    "yetenekSkorlari": {
+      "Müdahale": 71,
+      "Pozisyon Alma": 78,
+      "Güç": 73
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Mahmoud Hassan",
+    "kulup": "Manisa FK",
+    "yas": 20,
+    "mevki": "Defans",
+    "ulke": "Mısır",
+    "yetenekSkorlari": {
+      "Müdahale": 69,
+      "Pozisyon Alma": 70,
+      "Güç": 76
+    },
+    "potansiyel": 87,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Dries De Bruyne",
+    "kulup": "Wigan Athletic",
+    "yas": 23,
+    "mevki": "Kanat",
+    "ulke": "Belcika",
+    "yetenekSkorlari": {
+      "Hız": 69,
+      "Dribbling": 71,
+      "Orta Yapma": 74
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  },
+  {
+    "isim": "Jonathan Larin",
+    "kulup": "Birmingham City",
+    "yas": 23,
+    "mevki": "Orta Saha",
+    "ulke": "Kanada",
+    "yetenekSkorlari": {
+      "Pas": 78,
+      "Dribbling": 76,
+      "Teknik": 78
+    },
+    "potansiyel": 81,
+    "gorunurKarakter": [],
+    "motivasyon": "Gelisim"
+  },
+  {
+    "isim": "Kerem Şahin",
+    "kulup": "Gaziantep FK",
+    "yas": 21,
+    "mevki": "Forvet",
+    "ulke": "Turkiye",
+    "yetenekSkorlari": {
+      "Bitiricilik": 77,
+      "Hız": 72,
+      "Güç": 77
+    },
+    "potansiyel": 83,
+    "gorunurKarakter": [],
+    "motivasyon": "Para"
+  }
+]

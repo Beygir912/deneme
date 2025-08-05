@@ -1,0 +1,22 @@
+{
+  "Turkiye": [
+    { "ad": "Lezzet Durağı Kebap", "sektor": "Gıda", "seviye": 1, "min_teklif": 10000, "max_teklif": 50000 },
+    { "ad": "AnadoluNet", "sektor": "Telekomünikasyon", "seviye": 2, "min_teklif": 100000, "max_teklif": 250000 },
+    { "ad": "Bosphorus Holding", "sektor": "Holding", "seviye": 3, "min_teklif": 500000, "max_teklif": 1500000 }
+  ],
+  "Almanya": [
+    { "ad": "Kara Orman Fırını", "sektor": "Gıda", "seviye": 1, "min_teklif": 15000, "max_teklif": 60000 },
+    { "ad": "Vagenwerk Otomotiv", "sektor": "Otomotiv", "seviye": 2, "min_teklif": 200000, "max_teklif": 600000 },
+    { "ad": "Berlin Global Bank", "sektor": "Finans", "seviye": 3, "min_teklif": 750000, "max_teklif": 2000000 }
+  ],
+  "Ingiltere": [
+    { "ad": "The Queen's Pie", "sektor": "Gıda", "seviye": 1, "min_teklif": 20000, "max_teklif": 70000 },
+    { "ad": "RoyalAir", "sektor": "Ulaşım", "seviye": 2, "min_teklif": 250000, "max_teklif": 500000 },
+    { "ad": "London Financial Times", "sektor": "Medya", "seviye": 3, "min_teklif": 1000000, "max_teklif": 3000000 }
+  ],
+  "Ispanya": [
+    { "ad": "Sol Kumsalı Paella", "sektor": "Gıda", "seviye": 1, "min_teklif": 12000, "max_teklif": 55000 },
+    { "ad": "El Fuego Sportswear", "sektor": "Giyim", "seviye": 2, "min_teklif": 150000, "max_teklif": 400000 },
+    { "ad": "Banco de Madrid", "sektor": "Finans", "seviye": 3, "min_teklif": 600000, "max_teklif": 1800000 }
+  ]
+}

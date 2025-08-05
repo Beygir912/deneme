@@ -1,0 +1,1600 @@
+{
+  "caylak_krizleri": [
+    {
+      "id": "CAYLAK_001",
+      "baslik": "Kötü Alışkanlıklar",
+      "aciklama": "Genç oyuncun {OYUNCU_ISIM}, ilk maaşını gece hayatında harcıyor. Bu durum, {PROFESYONELLIK} gibi düşük profesyonelliğinin bir yansıması olabilir.",
+      "sartlar": {
+        "min_sayginlik": 0,
+        "max_sayginlik": 25,
+        "oyuncu_sartlari": {
+          "max_yas": 19,
+          "max_profesyonellik": 8
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Sert bir dille uyar. (1 AP)",
+          "sonuclar": {
+            "basari_sansi_turu": "PROFESYONELLIK_BAZLI",
+            "basarili": {
+              "mesaj": "Oyuncun hatasını anladı. (Moral +10, Sadakat +5)",
+              "oyuncu_etkisi": { "moral_artis": 10, "sadakat_artis": 5 }
+            },
+            "basarisiz": {
+              "mesaj": "Sert çıkışın ters tepti. Oyuncu sana cephe aldı. (Moral -15, Sadakat -10)",
+              "oyuncu_etkisi": { "moral_azalis": 15, "sadakat_azalis": 10 }
+            }
+          }
+        },
+        {
+          "metin": "Finansal danışman tut. (-€2,500)",
+          "sonuclar": {
+            "mesaj": "Profesyonel bir hamle. Ajansının imajı için olumlu bir adım. (Saygınlık +2)",
+            "butce_degisimi": -2500,
+            "sayginlik_degisimi": 2
+          }
+        },
+        {
+          "metin": "Görmezden gel. Gençtir, yapar.",
+          "sonuclar": {
+            "mesaj": "Kendi haline bıraktın. Umarız bu kötü alışkanlıkları kariyerini baltalamaz."
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_SAHTE_MENAJER_01",
+      "baslik": "Rakip Komplosu!",
+      "aciklama": "Sektördeki yerel rakiplerinden biri, oyuncun {OYUNCU_ISIM}'nın ailesini arayarak senin sahte bir menajer olduğunu ve onları dolandırdığını iddia etmiş! Oyuncunun ve ailesinin kafası karışık. Bu durumu acilen çözmelisin.",
+      "sartlar": {
+        "min_sayginlik": 0,
+        "max_sayginlik": 25,
+        "oyuncu_sartlari": {
+          "max_yas": 21
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Oyuncu ve ailesiyle toplantı yap.",
+          "sonuclar": {
+            "basari_sansi_turu": "SADAKAT_BAZLI",
+            "basarili": {
+              "mesaj": "Açık ve dürüst konuşman işe yaradı! Aile sana inandı ve {OYUNCU_ISIM}'nın sana olan sadakati tavan yaptı. Bu olay sizi birbirinize daha da bağladı.",
+              "oyuncu_etkisi": { "sadakat_artis": 25, "moral_artis": 10 }
+            },
+            "basarisiz": {
+              "mesaj": "Tüm çabalarına rağmen aileyi ikna edemedin. Rakibin yalanlarına inandılar ve oyuncun {OYUNCU_ISIM} ile olan sözleşmeni feshettiler! Bu, saygınlığına büyük bir darbe vurdu.",
+              "sayginlik_degisimi": -10,
+              "oyuncu_kaybi": true
+            }
+          }
+        },
+        {
+          "metin": "Rakip menajere yasal tehditte bulun.",
+          "sonuclar": {
+            "mesaj": "Avukatın, rakip menajere bir ihtarname gönderdi. Rakibin anında geri adım attı ancak bu agresif tavrın sektörde duyuldu. Bazıları seni 'kavgacı' olarak görebilir.",
+            "sayginlik_degisimi": -2,
+            "ajans_etkisi": { "etik_skor_azalis": -10 }
+          }
+        },
+        {
+          "metin": "Oyuncuya küçük bir 'hediye' ver.",
+          "sonuclar": {
+            "mesaj": "{OYUNCU_ISIM}'ya jest olarak {BUTCE_DEGISIMI_MUTLAK} değerinde bir hediye aldın. Oyuncunun sana olan güveni arttı ve ailesini dinlemedi. Ancak bu, gelecekte de benzer 'jestler' beklemesine neden olabilir.",
+            "butce_degisimi": -5000,
+            "oyuncu_etkisi": { "sadakat_artis": 15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_PARTI_SKANDALI_01",
+      "baslik": "Genç Yıldızın Partisi",
+      "aciklama": "3. ligde oynayan genç ve potansiyelli oyuncun {OYUNCU_ISIM}, dün gece geç saatte bir partide çekilmiş görüntülerini sosyal medyada paylaştı. Kulüp antrenörü bu sorumsuzluk karşısında küplere bindi ve yönetim senden acil bir açıklama bekliyor.",
+      "sartlar": {
+        "min_sayginlik": 0,
+        "max_sayginlik": 30,
+        "oyuncu_sartlari": {
+            "max_yas": 22,
+            "min_populerite": 10,
+            "max_profesyonellik": 12
+        }
+      },
+      "secenekler": [
+          {
+              "metin": "Oyuncuya resmi bir uyarıda bulun ve kamuoyundan özür dilemesini sağla.",
+              "sonuclar": {
+                  "basari_sansi_turu": "PROFESYONELLIK_BAZLI",
+                  "basarili": {
+                      "mesaj": "Oyuncun hatasını anladı ve profesyonelce bir özür metni yayınladı. Kulüp yönetimi bu olgun tavrını takdir etti. Her ne kadar oyuncunun morali biraz bozulsa da, kriz büyümeden kontrol altına alındı.",
+                      "kulup_iliski_artis": 10,
+                      "ajans_etkisi": { "etik_skor_artis": 5 },
+                      "oyuncu_etkisi": { "moral_azalis": 15 }
+                  },
+                  "basarisiz": {
+                      "mesaj": "Oyuncun özür dilemeyi reddetti ve 'Gençliğimi yaşayamayacak mıyım?' diyerek sana isyan etti. Bu durum kulüple aranı daha da gerdi ve oyuncunun sana olan sadakati azaldı.",
+                      "sayginlik_degisimi": -5,
+                      "kulup_iliski_azalis": 10,
+                      "oyuncu_etkisi": { "sadakat_azalis": 10 }
+                  }
+              }
+          },
+          {
+              "metin": "Olayı görmezden gel ve kulüpten durumu hafife almalarını iste.",
+              "sonuclar": {
+                  "mesaj": "'Gençler hata yapar' diyerek kulübü yatıştırmaya çalıştın. Oyuncun arkasında durduğun için memnun oldu, ancak kulüp yönetimi bu gevşek tavrından hiç hoşlanmadı ve ajansının ciddiyetsiz olduğunu düşünüyorlar.",
+                  "sayginlik_degisimi": -5,
+                  "kulup_iliski_azalis": 15,
+                  "oyuncu_etkisi": { "moral_artis": 10 }
+              }
+          },
+          {
+              "metin": "Oyuncuya sosyal medya eğitimi aldır.",
+              "sonuclar": {
+                  "basari_sansi_turu": "SABIT_75",
+                  "basarili": {
+                      "mesaj": "Bütçenden {BUTCE_DEGISIMI_MUTLAK} harcayarak oyuncuna profesyonel bir sosyal medya eğitimi aldırdın. Bu yatırımın hem kulübün gözünde itibarını artırdı hem de oyuncunun sana olan sadakatini perçinledi. Akıllıca bir hamle!",
+                      "butce_degisimi": -2500,
+                      "sayginlik_degisimi": 5,
+                      "ajans_etkisi": { "etik_skor_artis": 10 },
+                      "oyuncu_etkisi": { "sadakat_artis": 15 }
+                  },
+                  "basarisiz": {
+                      "mesaj": "Eğitim için {BUTCE_DEGISIMI_MUTLAK} harcadın ama oyuncun derslerden hiçbir şey anlamamış gibi görünüyor. Paran boşa gitti ve sorun hala çözülmedi.",
+                      "butce_degisimi": -2500
+                  }
+              }
+          }
+      ]
+    },
+    {
+      "id": "CAYLAK_ANTRENMAN_HIRSIZI_01",
+      "baslik": "Antrenman Hırsızı",
+      "aciklama": "Ajansından sızan bir bilgiyle, oyuncun {OYUNCU_ISIM}'nın özel antrenman programının rakip bir menajere satıldığı ortaya çıktı! Bu durum, kulüplerin sana olan güvenini sarstı ve oyuncunun gelişimi tehlikeye girdi.",
+      "sartlar": {
+        "min_sayginlik": 10,
+        "max_sayginlik": 35,
+        "oyuncu_sartlari": {
+          "min_potansiyel": 75
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Hırsızı bulmak için yasal işlem başlat.",
+          "sonuclar": {
+            "basari_sansi_turu": "AVUKAT_BAZLI",
+            "basarili": {
+              "mesaj": "Avukatının çabalarıyla sızıntının kaynağını buldun ve yasal süreci başlattın. Bu kararlı duruşun sektördeki itibarını tazeledi. Ancak, hukuki masraflar bütçeni biraz sarstı.",
+              "sayginlik_degisimi": 10,
+              "butce_degisimi": -10000,
+              "ajans_etkisi": { "etik_skor_artis": 5 }
+            },
+            "basarisiz": {
+              "mesaj": "Maalesef, delil yetersizliği nedeniyle yasal süreç tıkandı. Hem para kaybettin hem de sorunu çözemediğin için oyuncunun morali bozuldu.",
+              "butce_degisimi": -10000,
+              "sayginlik_degisimi": -5,
+              "oyuncu_etkisi": { "moral_azalis": 10 }
+            }
+          }
+        },
+        {
+          "metin": "Oyuncuya yeni bir program finanse et.",
+          "sonuclar": {
+            "mesaj": "Oyuncunun mağduriyetini gidermek için cebinden {BUTCE_DEGISIMI_MUTLAK} harcayarak ona daha gelişmiş, kişisel bir antrenman programı finanse ettin. Oyuncun bu jestin karşısında sana minnettar kaldı.",
+            "butce_degisimi": -7500,
+            "sayginlik_degisimi": 2,
+            "oyuncu_etkisi": { "moral_artis": 15, "sadakat_artis": 10 }
+          }
+        },
+        {
+          "metin": "Olayı unuttur, sessizce yeni program hazırla.",
+          "sonuclar": {
+            "mesaj": "Panik yapmadan, oyuncuna durumu çaktırmadan yeni bir antrenman programı hazırladın. Kriz sessizce atlatıldı, bütçen etkilenmedi ama bu olayın üstünü kapatmak pek de etik bir davranış sayılmaz.",
+            "ajans_etkisi": { "etik_skor_azalis": -5 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_AILE_BASKISI_01",
+      "baslik": "Aile İkna Krizi",
+      "aciklama": "Temsil ettiğin gelecek vadeden {OYUNCU_ISIM}'nın ailesi, 'daha büyük ve tecrübeli' bir ajansa geçmesi için ona sürekli baskı yapıyor. Oyuncunun sadakati ve morali bu durumdan olumsuz etkileniyor.",
+      "sartlar": {
+        "min_sayginlik": 0,
+        "max_sayginlik": 25,
+        "oyuncu_sartlari": {
+          "min_potansyiel": 80
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Aileyle özel bir toplantı düzenle.",
+          "sonuclar": {
+            "basari_sansi_turu": "ILISKI_VE_SAYGINLIK_BAZLI",
+            "basarili": {
+              "mesaj": "Aileyle yaptığın toplantıda onlara gelecek vizyonunu anlattın ve güvenlerini kazandın. Oyuncunun sana olan sadakati arttı. Toplantı masrafları bütçenden düştü.",
+              "butce_degisimi": -1000,
+              "oyuncu_etkisi": { "sadakat_artis": 20 }
+            },
+            "basarisiz": {
+              "mesaj": "Toplantı bir felaketti. Aileyi ikna edemedin ve sana karşı daha da cephe aldılar. Oyuncunun sadakati ciddi şekilde zedelendi.",
+              "oyuncu_etkisi": { "sadakat_azalis": 20 }
+            }
+          }
+        },
+        {
+          "metin": "Oyuncuya erken imza bonusu vaat et.",
+          "sonuclar": {
+            "mesaj": "Oyuncuya bir sonraki sözleşmesinde {BUTCE_DEGISIMI_MUTLAK} tutarında bir sadakat bonusu vaat ettin. Bu, oyuncunun ailesine karşı elini güçlendirdi ve şimdilik sana bağlı kaldı.",
+            "butce_degisimi": -15000,
+            "sayginlik_degisimi": 2,
+            "oyuncu_etkisi": { "sadakat_artis": 10 }
+          }
+        },
+        {
+          "metin": "Oyuncuyu serbest bırakmayı teklif et.",
+          "sonuclar": {
+            "mesaj": "'Eğer mutlu olmayacaksan, gitmekte serbestsin' diyerek rest çektin. Bu cömert tavrın sektörde duyuldu ve etik bir menajer olduğunu gösterdi, ancak değerli bir yeteneği kaybetme riski aldın.",
+            "sayginlik_degisimi": 5,
+            "ajans_etkisi": { "etik_skor_artis": 15 },
+            "oyuncu_kaybi_sansi": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_GAZETE_SKANDALI_01",
+      "baslik": "Yerel Gazete Skandalı",
+      "aciklama": "Bölgesel bir gazetede ajansının yüklü miktarda vergi borcu olduğuna dair asılsız bir iddia yayınlandı. Haber küçük olsa da, söylenti yayılıyor ve itibarını zedeliyor.",
+      "sartlar": {
+        "min_sayginlik": 5,
+        "max_sayginlik": 30
+      },
+      "secenekler": [
+        {
+          "metin": "Gazeteye resmi bir yalanlama gönder.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_70",
+            "basarili": {
+              "mesaj": "Gönderdiğin belgeler ve net açıklama sayesinde gazete tekzip yayınladı. Bu profesyonel duruşun saygınlığını artırdı.",
+              "sayginlik_degisimi": 5,
+              "ajans_etkisi": { "etik_skor_artis": 5 }
+            },
+            "basarisiz": {
+              "mesaj": "Gazete, kaynaklarının arkasında durduğunu belirterek yalanlamanı yayınlamadı. Kriz devam ediyor ve saygınlığın düştü.",
+              "sayginlik_degisimi": -8
+            }
+          }
+        },
+        {
+          "metin": "Sosyal medyadan canlı yayın aç.",
+          "sonuclar": {
+            "mesaj": "Sosyal medyadan yaptığın samimi açıklama takipçilerinden destek gördü ve söylentilerin önünü kesti. Halkla ilişkiler yeteneğin göz doldurdu.",
+            "sayginlik_degisimi": 3
+          }
+        },
+        {
+          "metin": "Kısa dönemli bir PR danışmanı tut.",
+          "sonuclar": {
+            "mesaj": "Profesyonel yardım almak en doğrusuydu. PR ajansı, {BUTCE_DEGISIMI_MUTLAK} karşılığında krizi hızla çözdü ve hatta sana birkaç yeni sponsorluk kapısı araladı.",
+            "butce_degisimi": -5000,
+            "sayginlik_degisimi": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_AMATOR_SAKATLIK_01",
+      "baslik": "Amatörce Sakatlanma",
+      "aciklama": "Genç oyuncun {OYUNCU_ISIM}, antrenmanda basit bir ısınma hareketini yanlış yaptığı için sakatlandı. Kulüp doktoru bu durumu 'sorumsuzluk' olarak nitelendirdi ve faturayı sana kesmeye çalışıyor.",
+      "sartlar": {
+        "min_sayginlik": 0,
+        "max_sayginlik": 25,
+        "oyuncu_sartlari": {
+            "max_yas": 20
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Tüm tedavi masraflarını üstlen.",
+          "sonuclar": {
+            "mesaj": "Oyuncunun arkasında durarak tüm masrafları karşıladın. Bu, oyuncunun sana olan sadakatini artırdı ve kulübe karşı sorumluluk sahibi bir menajer olduğunu gösterdi.",
+            "butce_degisimi": -8000,
+            "sayginlik_degisimi": 5,
+            "oyuncu_etkisi": { "sadakat_artis": 15, "moral_artis": 10 }
+          }
+        },
+        {
+          "metin": "Kulüple masrafları paylaşmayı teklif et.",
+          "sonuclar": {
+            "basari_sansi_turu": "ILISKI_BAZLI",
+            "basarili": {
+              "mesaj": "Kulüple yaptığın görüşme olumlu geçti. Masrafları yarı yarıya paylaşmayı kabul ettiler. Hem bütçeni korudun hem de kulüple ilişkini güçlendirdin.",
+              "butce_degisimi": -4000,
+              "kulup_iliski_artis": 10
+            },
+            "basarisiz": {
+              "mesaj": "Kulüp, sakatlığın tamamen oyuncunun hatası olduğunu söyleyerek teklifini reddetti. Tüm masraflar sana kaldı ve pazarlık girişimin ilişkileri zedeledi.",
+              "butce_degisimi": -8000,
+              "kulup_iliski_azalis": 5
+            }
+          }
+        },
+        {
+          "metin": "Masrafları kıs, minimal tedavi uygulat.",
+          "sonuclar": {
+            "mesaj": "Parayı düşünerek oyuncuna en ucuz tedaviyi uygulattın. Oyuncun bu cimriliğini fark etti ve kendini değersiz hissetti. Sana olan güveni azaldı.",
+            "oyuncu_etkisi": { "moral_azalis": 20, "sadakat_azalis": 15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_EKSİK_VIZE_01",
+      "baslik": "Eksik Vize Mühürü",
+      "aciklama": "Büyük umutlarla yurt dışına transferini planladığın oyuncun {OYUNCU_ISIM}'nın evraklarında eksik bir mühür tespit edildi. Futbol federasyonu lisans başvurusunu askıya aldı. Zaman daralıyor!",
+      "sartlar": {
+        "min_sayginlik": 15,
+        "max_sayginlik": 40
+      },
+      "secenekler": [
+        {
+          "metin": "Federasyondaki tanıdığına 'küçük bir hediye' gönder.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_50",
+            "basarili": {
+              "mesaj": "Yaptığın 'jest' işe yaradı ve evraklar bir anda onaylandı. Transfer gerçekleşti. Ancak bu etik dışı hareket, vicdanını rahatsız edebilir.",
+              "ajans_etkisi": { "etik_skor_azalis": -25 },
+              "butce_degisimi": -5000
+            },
+            "basarisiz": {
+              "mesaj": "SKANDAL! Rüşvet teklifin ortaya çıktı ve hem sen hem de oyuncun hakkında soruşturma başlatıldı! Ajansının itibarı yerle bir oldu.",
+              "sayginlik_degisimi": -25,
+              "ajans_etkisi": { "etik_skor_azalis": -50 }
+            }
+          }
+        },
+        {
+          "metin": "Evrakları eksiksizce yeniden düzenle.",
+          "sonuclar": {
+            "mesaj": "Doğru olanı yaptın ve süreci resmi yollardan hallettin. Bu biraz zaman aldı ama ajansının profesyonelliğini kanıtladın.",
+            "sayginlik_degisimi": 5,
+            "ajans_etkisi": { "etik_skor_artis": 10 }
+          }
+        },
+        {
+          "metin": "Oyuncuya başka bir lige yönelmesini öner.",
+          "sonuclar": {
+            "mesaj": "Bürokrasiyle uğraşmak yerine oyuncuna vize istemeyen bir lige transfer olmasını önerdin. Oyuncu bu B planından pek memnun kalmadı.",
+            "oyuncu_etkisi": { "moral_azalis": 10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_FORUM_TROL_01",
+      "baslik": "Yerel Forum Trolü",
+      "aciklama": "Bölgedeki popüler bir futbol forumunda, bir troll sürekli olarak ajansın ve oyuncun {OYUNCU_ISIM} hakkında asılsız ve alaycı iddialar yayıyor. Bu durum oyuncunun moralini bozmaya başladı.",
+      "sartlar": {
+        "min_sayginlik": 0,
+        "max_sayginlik": 25
+      },
+      "secenekler": [
+        {
+          "metin": "Troll'ün kimliğini tespit edip yasal uyarı gönder.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_60",
+            "basarili": {
+              "mesaj": "Küçük bir hukuki masraf karşılığında troll'ün kimliğini tespit edip bir uyarı gönderdin. Troll anında sessizliğe büründü. Kararlı duruşun takdir topladı.",
+              "butce_degisimi": -1500,
+              "sayginlik_degisimi": 5
+            },
+            "basarisiz": {
+              "mesaj": "Troll'ü bulma çabaların sonuçsuz kaldı ve harcadığın parayla kaldın. Hatta troll, bu girişimini de alay konusu yaptı.",
+              "butce_degisimi": -1500,
+              "sayginlik_degisimi": -3
+            }
+          }
+        },
+        {
+          "metin": "Pozitif bir içerik kampanyası başlat.",
+          "sonuclar": {
+            "mesaj": "Troll'e cevap vermek yerine, oyuncun hakkında olumlu bir video hazırlayıp sosyal medyada paylaştın. Kampanya ilgi gördü ve olumsuz yorumları gölgede bıraktı.",
+            "butce_degisimi": -1000,
+            "oyuncu_etkisi": { "populerite_artis": 5, "moral_artis": 10 }
+          }
+        },
+        {
+          "metin": "Görmezden gel, kendi kendine susar.",
+          "sonuclar": {
+            "mesaj": "Hiç tepki vermeyerek en doğru hamleyi yaptın. Birkaç gün sonra kimse troll'ü umursamadı ve konu kapandı."
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_STAJYER_KAOSU_01",
+      "baslik": "Acemi Stajyer Kaosu",
+      "aciklama": "Maliyetten kısmak için işe aldığın stajyer, ajansın tüm randevu takvimini karıştırmış! Oyuncular ve kulüp yetkilileri farklı saatlerde ofise gelerek büyük bir kaos yarattı. Herkes çok sinirli.",
+      "sartlar": {
+        "min_sayginlik": 0,
+        "max_sayginlik": 20
+      },
+      "secenekler": [
+        {
+          "metin": "Stajyeri derhal işten çıkar.",
+          "sonuclar": {
+            "mesaj": "Sorunun kaynağını ortadan kaldırarak hızlı bir çözüm buldun. Ancak bu durum, gelecekte ucuz iş gücüne yönelmeden önce iki kez düşünmen gerektiğini gösterdi.",
+            "ajans_etkisi": { "etik_skor_azalis": -5 }
+          }
+        },
+        {
+          "metin": "Stajyere ikinci bir şans ver.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_50",
+            "basarili": {
+              "mesaj": "Stajyere hatasını telafi etmesi için bir şans daha verdin. Genç çalışan bu anlayışın karşısında sana minnettar kaldı ve işine dört elle sarıldı.",
+              "ajans_etkisi": { "etik_skor_artis": 10 }
+            },
+            "basarisiz": {
+              "mesaj": "İyi niyetin suistimal edildi. Stajyer, ertesi hafta daha büyük bir hataya imza attı ve önemli bir kulüple olan ilişkini zedeledi.",
+              "sayginlik_degisimi": -5,
+              "kulup_iliski_azalis": -15
+            }
+          }
+        },
+        {
+          "metin": "Herkesten tek tek özür dile.",
+          "sonuclar": {
+            "mesaj": "Tüm gününü telefon başında, herkesten tek tek özür dileyerek geçirdin. Yorucu bir gündü ama alçakgönüllü tavrın sayesinde çoğu kişiyle aranı düzeltmeyi başardın.",
+            "sayginlik_degisimi": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_ACIL_BASIN_TOPLANTISI_01",
+      "baslik": "Erken Basın Toplantısı",
+      "aciklama": "Bir yerel kulüp, temsil ettiğin {OYUNCU_ISIM} ile ilgilendiklerini doğrulamak için aniden bir basın toplantısı düzenledi ve seni de davet etti. Henüz hazırlıklı değilsin ve yanlış bir kelime seçimi, pazarlık masasına oturmadan elini zayıflatabilir.",
+      "sartlar": {
+        "min_sayginlik": 5,
+        "max_sayginlik": 30
+      },
+      "secenekler": [
+        {
+          "metin": "Katıl ve dürüst ama diplomatik ol.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_65",
+            "basarili": {
+              "mesaj": "Toplantıda sakin kalarak durumu profesyonelce idare ettin. Basın, dürüstlüğünü takdir etti ve kulüple ilk görüşme için olumlu bir zemin oluştu.",
+              "sayginlik_degisimi": 5
+            },
+            "basarisiz": {
+              "mesaj": "Baskı altında yanlış bir kelime seçtin ve bu, manşetlere taşındı! Hem kulüp rahatsız oldu hem de oyuncunun kafası karıştı.",
+              "sayginlik_degisimi": -5,
+              "oyuncu_etkisi": { "moral_azalis": 10 }
+            }
+          }
+        },
+        {
+          "metin": "Toplantıyı boykot et ve açıklama yapma.",
+          "sonuclar": {
+            "mesaj": "Toplantıya katılmayarak medyaya malzeme vermedin. Ancak bu tavrın, kulüp tarafından 'amatörce' ve 'saygısızca' bulundu. Kulüple ilişkin ciddi şekilde zedelendi.",
+            "kulup_iliski_azalis": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_YANLIS_BONUS_01",
+      "baslik": "Yanlış Hesaplama Bonusu",
+      "aciklama": "Oyuncun {OYUNCU_ISIM} ile yaptığın sözleşmede vaat ettiğin performans bonusunu yanlış hesapladığını fark ettin. Oyuncu, beklediğinden daha az bir ödeme alacak ve durumu henüz bilmiyor.",
+      "sartlar": {
+        "min_sayginlik": 0,
+        "max_sayginlik": 25
+      },
+      "secenekler": [
+        {
+          "metin": "Fark ettirme, eksik kısmı bütçenden tamamla.",
+          "sonuclar": {
+            "mesaj": "Hatanı kendi cebinden {BUTCE_DEGISIMI_MUTLAK} ödeyerek kapattın. Oyuncun hiçbir şey fark etmedi ve sana olan güveni tam. Bu sana pahalıya patladı ama itibarını korudun.",
+            "butce_degisimi": -5000
+          }
+        },
+        {
+          "metin": "Durumu şeffafça oyuncuya açıkla.",
+          "sonuclar": {
+            "basari_sansi_turu": "SADAKAT_BAZLI",
+            "basarili": {
+              "mesaj": "Oyuncunla dürüstçe konuştun ve hatanı kabul ettin. Bu şeffaflığını takdir etti ve durumu anlayışla karşıladı. Sana olan sadakati arttı.",
+              "ajans_etkisi": { "etik_skor_artis": 10 },
+              "oyuncu_etkisi": { "sadakat_artis": 10 }
+            },
+            "basarisiz": {
+              "mesaj": "Oyuncun bu durumu 'profesyonellik dışı' olarak gördü ve hayal kırıklığına uğradı. 'Sana nasıl güvenirim?' diyerek moralini bozdu.",
+              "sayginlik_degisimi": -5,
+              "oyuncu_etkisi": { "moral_azalis": 15, "sadakat_azalis": 10 }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_ALKOLLU_MEKAN_01",
+      "baslik": "Soruşturma Gölgesi",
+      "aciklama": "Yerel bir magazin blogu, henüz reşit olmayan oyuncun {OYUNCU_ISIM}'nın alkollü bir mekanda çekilmiş bulanık bir fotoğrafını yayınladı. Kulüp ve oyuncunun ailesi çok huzursuz.",
+      "sartlar": {
+        "min_sayginlik": 0,
+        "max_sayginlik": 30,
+        "oyuncu_sartlari": {
+            "max_yas": 18
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Fotoğrafın sahte olduğunu iddia et ve blogu tehdit et.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_40",
+            "basarili": {
+              "mesaj": "Blöfün işe yaradı! Blog, yasal süreçle uğraşmamak için haberi kaldırdı. Kriz şimdilik atlatıldı ama bu riskli bir oyundu.",
+              "sayginlik_degisimi": 3
+            },
+            "basarisiz": {
+              "mesaj": "Blog, elindeki diğer kanıtları da yayınladı ve yalancı durumuna düştün! Skandal büyüdü ve hem saygınlığın hem de etik skorun yerle bir oldu.",
+              "sayginlik_degisimi": -15,
+              "ajans_etkisi": { "etik_skor_azalis": -20 }
+            }
+          }
+        },
+        {
+          "metin": "Oyuncunun kamuoyundan özür dilemesini sağla.",
+          "sonuclar": {
+            "mesaj": "Oyuncun bir gençlik hatası yaptığını kabul ederek özür diledi. Bu olgun tavır, kulüp ve aile nezdinde güven tazeledi. Etik olarak doğru olanı yaptın.",
+            "sayginlik_degisimi": 5,
+            "ajans_etkisi": { "etik_skor_artis": 15 },
+            "oyuncu_etkisi": { "moral_azalis": 10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_KUCUK_JEST_01",
+      "baslik": "Küçük Jest Talebi",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}'nın oynadığı alt lig kulübünün antrenörü, oyuncuna daha fazla forma şansı vermesi karşılığında senden antrenman sahası için 'küçük bir jest' (yeni toplar, yelekler vb.) talep ediyor. Bu, etik sınırları zorlayan bir istek.",
+      "sartlar": {
+        "min_sayginlik": 0,
+        "max_sayginlik": 25
+      },
+      "secenekler": [
+        {
+          "metin": "İsteği karşıla. (Ekipman al -{BUTCE_DEGISIMI_MUTLAK})",
+          "sonuclar": {
+            "mesaj": "Antrenöre istediği malzemeleri hediye ettin. Oyuncun bir sonraki maç ilk 11'de başladı. Bu 'yatırımın' işe yaradı ama bu tür taleplerin önünü açmış olabilirsin.",
+            "butce_degisimi": -3000,
+            "ajans_etkisi": { "etik_skor_azalis": -10 }
+          }
+        },
+        {
+          "metin": "Talebi reddet ve profesyonel kal.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_50",
+            "basarili": {
+              "mesaj": "Antrenöre bunun etik olmadığını ve oyuncunun formayı hak ederek alması gerektiğini söyledin. Duruşuna saygı duydu ve oyuncuna adil davrandı.",
+              "sayginlik_degisimi": 5,
+              "ajans_etkisi": { "etik_skor_artis": 10 }
+            },
+            "basarisiz": {
+              "mesaj": "Talebi reddetmen antrenörü kızdırdı. Oyuncun {OYUNCU_ISIM} bir sonraki maçta kadro dışı bırakıldı!",
+              "oyuncu_etkisi": { "moral_azalis": -25 }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_ACIL_CEKIM_01",
+      "baslik": "Acil Reklam Çekimi",
+      "aciklama": "Yerel bir spor markası, oyuncun {OYUNCU_ISIM} ile yarın sabah acil bir fotoğraf çekimi yapmak istiyor. Ajansının ne profesyonel bir fotoğrafçısı ne de ekipmanı var. Bu fırsatı kaçırmak istemiyorsun.",
+      "sartlar": {
+        "min_sayginlik": 5,
+        "max_sayginlik": 30,
+        "oyuncu_sartlari": {
+          "min_populerite": 20
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Hızlıca ekipman kirala ve kendin çek.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_60",
+            "basarili": {
+              "mesaj": "Ekipman kiralayıp amatör bir set kurdun. Çekimler fena olmadı ve marka memnun kaldı. Bu girişimciliğin sana küçük bir saygınlık puanı kazandırdı.",
+              "butce_degisimi": -1000,
+              "sayginlik_degisimi": 3
+            },
+            "basarisiz": {
+              "mesaj": "Kiraladığın ekipmanlar ve yetersiz ışık yüzünden fotoğraflar berbat oldu. Marka hayal kırıklığına uğradı ve paran boşa gitti.",
+              "butce_degisimi": -1000,
+              "sayginlik_degisimi": -5
+            }
+          }
+        },
+        {
+          "metin": "Markadan ekipman desteği rica et.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_30",
+            "basarili": {
+              "mesaj": "Marka, bu ani isteğin farkında olarak sana ekipman ve fotoğrafçı desteği sağladı. Harika bir iş birliği oldu ve bütçen etkilenmedi.",
+              "sayginlik_degisimi": 5
+            },
+            "basarisiz": {
+              "mesaj": "Marka, bu talebini 'hazırlıksızlık' olarak gördü ve teklifi geri çekti. Önemli bir fırsatı kaçırdın.",
+              "sayginlik_degisimi": -5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAYLAK_SOZLESME_ACIGI_01",
+      "baslik": "Sözleşmedeki Küçük Yazı",
+      "aciklama": "Henüz bir avukatın olmadığı için, oyuncun {OYUNCU_ISIM}'nın sözleşmesini kendin hazırlamıştın. Kulüp, sözleşmedeki bir açığı fark etti ve oyuncunun imaj haklarının %75'ine 'yanlışlıkla' sahip olduklarını iddia ediyorlar. Bu büyük bir gelir kaybı demek!",
+      "sartlar": {
+        "min_sayginlik": 0,
+        "max_sayginlik": 25
+      },
+      "secenekler": [
+        {
+          "metin": "Kulüple masaya oturup hatayı kabul et.",
+          "sonuclar": {
+            "mesaj": "Tecrübesizliğini ve hatanı kabul ederek kulüple anlaştın. İmaj haklarının %50'sini onlara bırakarak durumu kurtardın. Bu sana pahalı bir ders oldu.",
+            "oyuncu_etkisi": { "gelir_kaybi_yuzdesi": 50 },
+            "kulup_iliski_artis": 5
+          }
+        },
+        {
+          "metin": "Dışarıdan pahalı bir avukat tut.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_60",
+            "basarili": {
+              "mesaj": "Tuttuğun kurt avukat, {BUTCE_DEGISIMI_MUTLAK} karşılığında sözleşmedeki açığı lehinize çevirmeyi başardı! Kulüp geri adım attı ve oyuncunun tüm hakları korundu.",
+              "butce_degisimi": -15000,
+              "sayginlik_degisimi": 5
+            },
+            "basarisiz": {
+              "mesaj": "Tuttuğun avukat bile bu bariz hatayı düzeltemedi. Hem {BUTCE_DEGISIMI_MUTLAK} avukatlık ücreti ödedin hem de oyuncunun imaj haklarının %75'ini kaybettin. Tam bir felaket!",
+              "butce_degisimi": -15000,
+              "oyuncu_etkisi": { "gelir_kaybi_yuzdesi": 75 },
+              "sayginlik_degisimi": -5
+            }
+          }
+        },
+        {
+          "metin": "Medyaya sızdırıp kamuoyu baskısı oluştur.",
+          "sonuclar": {
+            "mesaj": "Kulübün 'küçük bir ajansı ezmeye çalıştığını' medyaya sızdırdın. Oluşan kamuoyu baskısı sayesinde kulüp geri adım attı ama bu tehlikeli oyun, kulüple arandaki tüm köprüleri yaktı.",
+            "kulup_iliski_azalis": -50,
+            "sayginlik_degisimi": 3
+          }
+        }
+      ]
+    }
+  ],
+  
+  
+  "profesyonel_krizleri": [
+    {
+      "id": "PROF_001",
+      "baslik": "Şike Fısıltısı",
+      "aciklama": "Güvenilir (!) bir muhbir, oyuncun {OYUNCU_ISIM}'in oynayacağı kritik maçla ilgili şike fısıltıları olduğunu ve istersen bu bilgiyi bahis için kullanabileceğini söylüyor. Bu etik bir ikilem.",
+      "sartlar": {
+        "min_sayginlik": 26,
+        "max_sayginlik": 60
+      },
+      "secenekler": [
+        {
+          "metin": "Bu kirli oyuna alet olmam.",
+          "sonuclar": {
+            "mesaj": "Profesyonel duruşunu korudun. Bu, sektördeki itibarını pekiştirdi. (Saygınlık +10)",
+            "sayginlik_degisimi": 10
+          }
+        },
+        {
+          "metin": "Bahse gir. Risk almadan kazanılmaz.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_40",
+            "basarili": {
+              "mesaj": "Riskli kumarın kazandırdı! Kimse bir şey fark etmedi ve cebin doldu. (Bütçe +€75,000)",
+              "butce_degisimi": 75000
+            },
+            "basarisiz": {
+              "mesaj": "SKANDAL! Bahis şebekesi ortaya çıkarıldı ve adın olaya karıştı! Büyük bir ceza ve saygınlık kaybı yaşadın. (Saygınlık -30, Bütçe -€25,000)",
+              "butce_degisimi": -25000,
+              "sayginlik_degisimi": -30
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_RAKIP_ENTRIKA_01",
+      "baslik": "Rakip Menajer Entrikası",
+      "aciklama": "Sektördeki en büyük rakiplerinden biri, oyuncun {OYUNCU_ISIM}'nın kulüp yönetimine onun disiplin sorunları olduğuna dair asılsız fısıltılar yayıyor. Kulüp, oyuncunun antrenman verilerini senden talep etti.",
+      "sartlar": {
+        "min_sayginlik": 30,
+        "max_sayginlik": 65
+      },
+      "secenekler": [
+        {
+          "metin": "Karşı medya saldırısı başlat.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_50",
+            "basarili": {
+              "mesaj": "Medyadaki bağlantılarını kullanarak rakip menajerin kirli oyunlarını ifşa ettin. Rakibin itibar kaybetti, sen ise kararlı duruşunla saygınlık kazandın.",
+              "sayginlik_degisimi": 7,
+              "ajans_etkisi": { "etik_skor_azalis": -10 }
+            },
+            "basarisiz": {
+              "mesaj": "Saldırın geri tepti ve sen iftiracı durumuna düştün. Rakibin mağduru oynarken senin saygınlığın ciddi şekilde düştü.",
+              "sayginlik_degisimi": -10
+            }
+          }
+        },
+        {
+          "metin": "Kanıtları toplayıp kulübe sun.",
+          "sonuclar": {
+            "mesaj": "Oyuncunun antrenman verilerini ve profesyonelliğini kanıtlayan belgeleri kulübe sundun. Yönetim, sana olan güvenini tazeledi ve rakip menajerle arasına mesafe koydu.",
+            "kulup_iliski_artis": 15,
+            "sayginlik_degisimi": 5,
+            "ajans_etkisi": { "etik_skor_artis": 10 }
+          }
+        },
+        {
+          "metin": "Sessiz kal, işinle cevap ver.",
+          "sonuclar": {
+            "mesaj": "Dedikodulara kulak asmadın. Ancak bu sessizlik, kulüp yönetiminin zihninde bir şüphe tohumu ekti. Sana karşı artık daha temkinliler.",
+            "kulup_iliski_azalis": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_ROPORTAJ_GAFI_01",
+      "baslik": "Medya Röportajında Gaf",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}, canlı yayındaki bir röportajda ağzından kaçırdığı bir cümleyle kulüp yönetiminin transfer politikasını eleştirdi. Sözleri anında manşet oldu ve kulüp başkanı seni aradı.",
+      "sartlar": {
+        "min_sayginlik": 25,
+        "max_sayginlik": 70,
+        "oyuncu_sartlari": {
+            "min_populerite": 40
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Açıklamayı 'yanlış anlaşıldı' diye düzelt.",
+          "sonuclar": {
+            "mesaj": "Hızlıca bir basın bülteni yayınlayarak oyuncunun sözlerinin cımbızlandığını ve yanlış anlaşıldığını belirttin. Kriz büyümeden söndü, ama kimse bu açıklamaya tam olarak inanmadı.",
+            "sayginlik_degisimi": -2
+          }
+        },
+        {
+          "metin": "Oyuncunun özür dilemesini sağla.",
+          "sonuclar": {
+            "basari_sansi_turu": "PROFESYONELLIK_BAZLI",
+            "basarili": {
+              "mesaj": "Oyuncun, yaptığı hatadan dolayı samimi bir özür diledi. Kulüp yönetimi bu olgun tavrı takdir etti ve oyuncuyla aralarındaki buzlar eridi.",
+              "kulup_iliski_artis": 10,
+              "oyuncu_etkisi": { "moral_artis": 5 }
+            },
+            "basarisiz": {
+              "mesaj": "Oyuncunun özrü samimiyetsiz bulundu ve taraftarlar tarafından 'yapmacık' olarak nitelendirildi. Oyuncunun moral ve sadakati bu süreçte yıprandı.",
+              "oyuncu_etkisi": { "moral_azalis": 10, "sadakat_azalis": 5 }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_COCUKLUK_ASKI_01",
+      "baslik": "Çocukluk Aşkı",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}'nın çocukken, şu anki kulübünün ezeli rakibinin formasıyla çekilmiş fotoğrafları sosyal medyada yayıldı. Kendi kulübünün fanatik taraftar grupları bu duruma büyük tepki gösteriyor.",
+      "sartlar": {
+        "min_sayginlik": 25,
+        "max_sayginlik": 60
+      },
+      "secenekler": [
+        {
+          "metin": "Bunun sadece bir 'çocukluk anısı' olduğunu açıkla.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_70",
+            "basarili": {
+              "mesaj": "Yaptığın mantıklı açıklama, taraftarların büyük bir kısmını sakinleştirdi. Konu birkaç güne kapandı.",
+              "sayginlik_degisimi": 2
+            },
+            "basarisiz": {
+              "mesaj": "Açıklaman fanatik grupları daha da ateşledi. Oyuncun bir sonraki maçta ıslıklandı ve morali bozuldu.",
+              "oyuncu_etkisi": { "moral_azalis": 15 }
+            }
+          }
+        },
+        {
+          "metin": "Oyuncuya özel bir taraftar etkinliği düzenlet.",
+          "sonuclar": {
+            "mesaj": "Bütçenden {BUTCE_DEGISIMI_MUTLAK} harcayarak oyuncunun taraftarlarla bir araya geldiği bir imza günü düzenledin. Bu samimi jest, taraftarın gönlünü almayı başardı.",
+            "butce_degisimi": -4000,
+            "sayginlik_degisimi": 5,
+            "oyuncu_etkisi": { "populerite_artis": 5 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_LUKS_HAYAT_01",
+      "baslik": "Lüks Hayat Skandalı",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}'nın lüks bir tatilde aşırı para harcarken çekilmiş görüntüleri basına sızdı. Kulübün ligde kötü giderken oyuncunun bu umursamaz tavrı taraftarları ve yönetimi çileden çıkardı.",
+      "sartlar": {
+        "min_sayginlik": 40,
+        "max_sayginlik": 75,
+        "oyuncu_sartlari": {
+            "min_populerite": 50
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Haberi 'eski görüntü' diye yalanla.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_30",
+            "basarili": {
+              "mesaj": "Medyadaki bağlantıların sayesinde haberin eski olduğuna dair karşı bir algı yaratmayı başardın. Kriz şimdilik söndü ama büyük bir risk aldın.",
+              "ajans_etkisi": { "etik_skor_azalis": -15 }
+            },
+            "basarisiz": {
+              "mesaj": "Yalanın ortaya çıktı! Görüntülerin yeni olduğu kanıtlandı ve hem yalancı durumuna düştün hem de krizi ikiye katladın. Saygınlığın ve etik skorun dibi gördü.",
+              "sayginlik_degisimi": -15,
+              "ajans_etkisi": { "etik_skor_azalis": -30 }
+            }
+          }
+        },
+        {
+          "metin": "Oyuncuyu özür dilet ve imaj kampanyası başlat.",
+          "sonuclar": {
+            "mesaj": "Oyuncun kamuoyundan özür diledi ve bir sonraki maaşını bir hayır kurumuna bağışlayacağını açıkladı. Bu hamle, taraftarın ve yönetimin güvenini büyük ölçüde tazeledi.",
+            "sayginlik_degisimi": 8,
+            "kulup_iliski_artis": 10,
+            "ajans_etkisi": { "etik_skor_artis": 10 }
+          }
+        },
+        {
+          "metin": "Sessiz kal, unutulmasını bekle.",
+          "sonuclar": {
+            "mesaj": "Sessizliğin, oyuncunun ve senin durumu umursamadığınız şeklinde yorumlandı. Kulüp, oyuncuya para cezası kesti ve sana olan güvenleri azaldı.",
+            "sayginlik_degisimi": -7,
+            "kulup_iliski_azalis": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_ARAC_KAZASI_01",
+      "baslik": "Lüks Araç Kazası",
+      "aciklama": "Oyuncun {OYUNCU_ISIM} gece geç saatte lüks aracıyla küçük bir kaza yaptı. Yaralanan olmasa da, alkol sınırında olduğu ve olay yerinden hızla ayrıldığı dedikoduları medyayı sardı. Sponsorlar durumdan rahatsız.",
+      "sartlar": {
+        "min_sayginlik": 30,
+        "max_sayginlik": 70,
+        "oyuncu_sartlari": {
+          "min_populerite": 40
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Oyuncuyu rehabilitasyona ve 'Trafik Güvenliği' kampanyasına yönlendir.",
+          "sonuclar": {
+            "mesaj": "Oyuncunu bir sosyal sorumluluk projesine yönlendirerek krizi fırsata çevirdin. Kamuoyu, bu olgun adımı takdir etti ve sponsorlar rahat bir nefes aldı.",
+            "sayginlik_degisimi": 10,
+            "ajans_etkisi": { "etik_skor_artis": 15 }
+          }
+        },
+        {
+          "metin": "Sessiz kal ve olayın unutulmasını bekle.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_40",
+            "basarili": {
+              "mesaj": "Şanslıydın. Medya daha büyük bir haber buldu ve olay kısa sürede unutuldu. Sponsorlar şimdilik sessiz kaldı.",
+              "sayginlik_degisimi": -2
+            },
+            "basarisiz": {
+              "mesaj": "Sessizliğin, iddiaları kabul ettiğin şeklinde yorumlandı. Ana sponsorlardan biri anlaşmasını feshetti ve bu durum bütçene ciddi zarar verdi.",
+              "butce_degisimi": -50000,
+              "sayginlik_degisimi": -10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_SOYUNMA_ODASI_01",
+      "baslik": "Soyunma Odası Kavgası",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}, kaybedilen bir maç sonrası soyunma odasında teknik direktörle sert bir tartışma yaşadı. Olay anında medyaya sızdı ve kulüp yönetimi senden bir açıklama bekliyor.",
+      "sartlar": {
+        "min_sayginlik": 35,
+        "max_sayginlik": 70,
+        "oyuncu_sartlari": {
+          "min_tartismacilik": 14
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Oyuncuna sahip çık, teknik direktörü eleştir.",
+          "sonuclar": {
+            "mesaj": "Oyuncunun arkasında durarak teknik direktörün taktiklerini eleştirdin. {OYUNCU_ISIM} sana minnettar kaldı, ancak kulüp yönetimi bu tavrından hiç hoşlanmadı ve seni 'sorun çıkaran menajer' olarak etiketledi.",
+            "oyuncu_etkisi": { "sadakat_artis": 20 },
+            "kulup_iliski_azalis": -25
+          }
+        },
+        {
+          "metin": "Direktörle bir uzlaşma toplantısı ayarla.",
+          "sonuclar": {
+            "basari_sansi_turu": "ILISKI_BAZLI",
+            "basarili": {
+              "mesaj": "Arabuluculuk yeteneklerin sayesinde oyuncu ve teknik direktörü bir araya getirdin. İkili arasındaki buzlar eridi ve kulüp bu profesyonel yaklaşımını takdir etti.",
+              "kulup_iliski_artis": 15,
+              "sayginlik_degisimi": 5
+            },
+            "basarisiz": {
+              "mesaj": "Toplantı daha da büyük bir kavgayla sonuçlandı! Medya bu durumu 'Büyük Kriz' manşetiyle duyurdu. Artık kulüpte istenmeyen adamsın.",
+              "sayginlik_degisimi": -10,
+              "kulup_iliski_azalis": -20
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_DOPING_SUPHESI_01",
+      "baslik": "Yasaklı Madde Testi",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}'nın kullandığı bir vitamin takviyesi, rutin doping testinde 'şüpheli' bir değere yol açtı. B numunesi sonucu beklenirken, medya 'Doping Skandalı mı?' başlıkları atmaya başladı bile.",
+      "sartlar": {
+        "min_sayginlik": 40,
+        "max_sayginlik": 80
+      },
+      "secenekler": [
+        {
+          "metin": "Hemen 'yanlış pozitif' açıklaması yap.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_50",
+            "basarili": {
+              "mesaj": "Hızlı tepkin ve net duruşun, B numunesi temiz çıkınca seni haklı çıkardı. Oyuncunun imajını başarıyla korudun.",
+              "sayginlik_degisimi": 10
+            },
+            "basarisiz": {
+              "mesaj": "Kötü haber! B numunesi de pozitif çıktı ve senin erken açıklaman yalan beyan olarak kabul edildi. Hem oyuncun ceza aldı hem de senin saygınlığın yerle bir oldu.",
+              "sayginlik_degisimi": -20,
+              "ajans_etkisi": { "etik_skor_azalis": -20 }
+            }
+          }
+        },
+        {
+          "metin": "Sessiz kalıp resmi sonuçları bekle.",
+          "sonuclar": {
+            "mesaj": "Sessiz kalarak süreci profesyonelce yönettin. Bu durum, sonuç ne olursa olsun senin soğukkanlı bir menajer olduğunu gösterdi.",
+            "ajans_etkisi": { "etik_skor_artis": 10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_GIZLI_GORUSME_01",
+      "baslik": "Gizli Görüşme Skandalı",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}, kulübünden habersizce ezeli rakipleriyle bir görüşme yapmış! Bu haber basına sızdı ve oynadığı kulübün taraftarları onu 'hain' ilan etti.",
+      "sartlar": {
+        "min_sayginlik": 40,
+        "max_sayginlik": 75
+      },
+      "secenekler": [
+        {
+          "metin": "Tüm suçu üzerine al, oyuncuyu koru.",
+          "sonuclar": {
+            "mesaj": "'Görüşmeyi ben ayarladım, oyuncumun haberi yoktu' diyerek tüm suçu üstlendin. Oyuncun bu fedakarlığın karşısında sana sonsuz bir sadakatle bağlandı. Ancak mevcut kulübü seni kara listeye aldı.",
+            "sayginlik_degisimi": -5,
+            "kulup_iliski_azalis": -40,
+            "oyuncu_etkisi": { "sadakat_artis": 30 }
+          }
+        },
+        {
+          "metin": "Oyuncunun hata yaptığını kabul etmesini sağla.",
+          "sonuclar": {
+            "mesaj": "Oyuncun bir açıklama yaparak gençliğine verip hata yaptığını ve kulübüne sadık olduğunu söyledi. Bu dürüst tavır, taraftarların bir kısmını yumuşattı ve etik olarak doğru olanı yaptın.",
+            "sayginlik_degisimi": 3,
+            "ajans_etkisi": { "etik_skor_artis": 10 }
+          }
+        },
+        {
+          "metin": "Haberi yalanla ve medyayı suçla.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_25",
+            "basarili": {
+              "mesaj": "Agresif bir şekilde haberi yalanladın ve medyayı karalama kampanyası yapmakla suçladın. Şaşırtıcı bir şekilde, kamuoyu sana inandı!",
+              "sayginlik_degisimi": 5
+            },
+            "basarisiz": {
+              "mesaj": "Yalanın anında ortaya çıktı! Gazeteciler, görüşmenin yapıldığı otelden güvenlik kamerası görüntülerini yayınladı. Hem sen hem de oyuncun rezil oldunuz.",
+              "sayginlik_degisimi": -20,
+              "kulup_iliski_azalis": -20,
+              "ajans_etkisi": { "etik_skor_azalis": -20 }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_SIKE_SORUSTURMASI_01",
+      "baslik": "Şike Soruşturması Gölgesi",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}'nın adının, birkaç sezon önce oynadığı bir maçla ilgili başlatılan şike soruşturmasında geçtiği iddia ediliyor. Henüz resmi bir kanıt yok ama medya bu haberi manşetten veriyor.",
+      "sartlar": {
+        "min_sayginlik": 50,
+        "max_sayginlik": 85
+      },
+      "secenekler": [
+        {
+          "metin": "Oyuncunun masumiyetini savunan bir medya kampanyası başlat.",
+          "sonuclar": {
+            "mesaj": "Büyük bir bütçe ayırarak oyuncunun masumiyetini vurgulayan profesyonel bir PR kampanyası başlattın. Kampanya, kamuoyu algısını lehinize çevirdi.",
+            "butce_degisimi": -20000,
+            "sayginlik_degisimi": 8
+          }
+        },
+        {
+          "metin": "Sessiz kalıp hukuki süreci bekle.",
+          "sonuclar": {
+            "mesaj": "Hiçbir açıklama yapmayarak hukuki sürecin sonuçlanmasını beklemeyi tercih ettin. Bu profesyonel ve soğukkanlı duruşun, sektördeki diğer büyük isimler tarafından takdirle karşılandı.",
+            "ajans_etkisi": { "etik_skor_artis": 15 }
+          }
+        },
+        {
+          "metin": "Oyuncuyu yurt dışına transfer etmeye çalış.",
+          "sonuclar": {
+            "mesaj": "Gündemden uzaklaştırmak için oyuncuyu aceleyle başka bir ülkeye transfer etmeye çalıştın. Bu hamle, birçok kişi tarafından 'suçunu kabul edip kaçıyor' olarak yorumlandı.",
+            "sayginlik_degisimi": -10,
+            "ajans_etkisi": { "etik_skor_azalis": -10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_TRANSFERDE_IHANET_01",
+      "baslik": "Transferde İhanet",
+      "aciklama": "Rakip bir menajer, oyuncun {OYUNCU_ISIM}'ya senden habersiz bir şekilde çok daha yüksek bir komisyon payı teklif ederek aklını çelmeye çalışmış. Oyuncun durumu sana anlattı ama kafasının karıştığı her halinden belli.",
+      "sartlar": {
+        "min_sayginlik": 35,
+        "max_sayginlik": 70
+      },
+      "secenekler": [
+        {
+          "metin": "Rakip menajeri basına ifşa et.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_60",
+            "basarili": {
+              "mesaj": "Rakibin etik dışı hamlesini kanıtlarıyla birlikte basına sızdırdın. Menajer büyük itibar kaybetti, sen ise dürüstlüğünle saygınlık kazandın.",
+              "sayginlik_degisimi": 8
+            },
+            "basarisiz": {
+              "mesaj": "İspatlayamadığın iddialar 'çamur at izi kalsın' olarak yorumlandı. Sektördeki bu kirli savaş algısı senin de imajını zedeledi.",
+              "sayginlik_degisimi": -5,
+              "ajans_etkisi": { "etik_skor_azalis": -5 }
+            }
+          }
+        },
+        {
+          "metin": "Oyuncuya sadık kal, yeni sözleşme pazarlığı yap.",
+          "sonuclar": {
+            "mesaj": "Oyuncuna, 'Biz bir aileyiz' diyerek onu ne kadar önemsediğini gösterdin ve mevcut kulübüyle daha iyi şartlarda yeni bir sözleşme imzalattın. Sadakati artık sarsılmaz.",
+            "oyuncu_etkisi": { "sadakat_artis": 25, "moral_artis": 10 },
+            "kulup_iliski_artis": 10
+          }
+        },
+        {
+          "metin": "Rakibin teklifini bir koz olarak kullan.",
+          "sonuclar": {
+            "mesaj": "Rakibin teklifini kullanarak oyuncunu daha yüksek bir bedelle başka bir kulübe pazarladın. Büyük bir komisyon kazandın ama bu hamlen oyuncunun gözünde seni 'paragöz' yaptı.",
+            "butce_degisimi": 100000,
+            "oyuncu_etkisi": { "sadakat_azalis": -20 },
+            "ajans_etkisi": { "etik_skor_azalis": -10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_AILE_KAVGASI_01",
+      "baslik": "Medyada Aile Kavgası",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}'nın ailesi, sosyal medya üzerinden kulüp yönetimini ve teknik direktörü eleştiren imalı paylaşımlar yapıyor. Kulüp bu durumdan son derece rahatsız ve oyuncu arada kalmış durumda.",
+      "sartlar": {
+        "min_sayginlik": 30,
+        "max_sayginlik": 65
+      },
+      "secenekler": [
+        {
+          "metin": "Aileyle konuş ve paylaşımları sildirt.",
+          "sonuclar": {
+            "mesaj": "Aileyi, bu tür paylaşımların oyuncunun kariyerine zarar vereceği konusunda ikna ettin. Paylaşımlar silindi ve kriz büyümeden çözüldü.",
+            "kulup_iliski_artis": 10,
+            "oyuncu_etkisi": { "moral_artis": 5 }
+          }
+        },
+        {
+          "metin": "Kulüple görüşüp aileyi savun.",
+          "sonuclar": {
+            "mesaj": "Oyuncunun arkasında durarak kulübe, ailenin endişelerinin haklı olabileceğini söyledin. Oyuncun bu tavrını takdir etti ama kulüp yönetimi seni 'sorunlu' olarak görmeye başladı.",
+            "oyuncu_etkisi": { "sadakat_artis": 15 },
+            "kulup_iliski_azalis": -15
+          }
+        },
+        {
+          "metin": "Sessiz kal, görmezden gel.",
+          "sonuclar": {
+            "mesaj": "Konuya hiç müdahil olmadın. Ancak bu sessizliğin, durumu onayladığın şeklinde yorumlandı ve kulübün sana karşı tavrı soğudu.",
+            "kulup_iliski_azalis": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_KULIS_DEDIKODUSU_01",
+      "baslik": "Kulis Dedikodusu",
+      "aciklama": "Oyuncun {OYUNCU_ISIM} hakkında kulüp içinde 'disiplin sorunları yaşadığı ve antrenmanlara isteksiz katıldığı' yönünde söylentiler dolaşıyor. Medya bu dedikodunun kokusunu aldı ve doğrulamak için sürekli seni arıyor.",
+      "sartlar": {
+        "min_sayginlik": 30,
+        "max_sayginlik": 65
+      },
+      "secenekler": [
+        {
+          "metin": "Hızlıca basın toplantısı düzenle ve yalanla.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_70",
+            "basarili": {
+              "mesaj": "Net ve kararlı duruşunla söylentilerin önünü kestin. Medya ikna oldu ve konu kapandı.",
+              "sayginlik_degisimi": 5
+            },
+            "basarisiz": {
+              "mesaj": "Basın toplantısı sırasında antrenörün yaptığı imalı bir açıklama, yalanlamanı boşa çıkardı. Söylentiler daha da alevlendi.",
+              "sayginlik_degisimi": -8,
+              "kulup_iliski_azalis": -10
+            }
+          }
+        },
+        {
+          "metin": "Sessiz kal, söylentiler kendi kendine sönsün.",
+          "sonuclar": {
+            "mesaj": "Sessiz kalarak dedikodulara malzeme vermedin. Birkaç hafta sonra, oyuncunun sahadaki iyi performansı sayesinde söylentiler unutuldu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_GIZLI_SAKATLIK_01",
+      "baslik": "Gizli Sakatlık Raporu",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}'nın hafif bir sakatlığı olmasına rağmen, kulübün sağlık ekibinin kritik maç öncesi bu durumu gizleyerek onu iğneyle oynatmayı planladığını öğrendin. Bu, oyuncunun kariyerini riske atabilir.",
+      "sartlar": {
+        "min_sayginlik": 40,
+        "max_sayginlik": 75
+      },
+      "secenekler": [
+        {
+          "metin": "Durumu medyaya sızdır.",
+          "sonuclar": {
+            "mesaj": "Haberi güvenilir bir gazeteciye sızdırdın. Çıkan haber sonrası oluşan kamuoyu baskısı nedeniyle kulüp geri adım attı ve oyuncunu dinlendirdi. Etik olarak doğru olanı yaptın ama kulüp bu hamleni asla unutmayacak.",
+            "ajans_etkisi": { "etik_skor_artis": 20 },
+            "kulup_iliski_azalis": -50
+          }
+        },
+        {
+          "metin": "Kulüple gizlice görüş, orta yolu bul.",
+          "sonuclar": {
+            "mesaj": "Kulüp yönetimiyle kapalı kapılar ardında bir toplantı yaptın. Oyuncunun uzun vadeli sağlığının daha önemli olduğu konusunda onları ikna ettin. Bu profesyonel ve korumacı tavrın, oyuncunun sana olan sadakatini perçinledi.",
+            "sayginlik_degisimi": 5,
+            "oyuncu_etkisi": { "sadakat_artis": 20 }
+          }
+        },
+        {
+          "metin": "Oyuncuyu özel tedaviye gönder.",
+          "sonuclar": {
+            "mesaj": "Kulübe güvenmeyerek, {BUTCE_DEGISIMI_MUTLAK} harcayıp oyuncuyu kendi anlaştığın bir kliniğe gönderdin. Oyuncun hızla iyileşti ve sana minnettar kaldı, ancak bu masraflı bir çözümdü.",
+            "butce_degisimi": -25000,
+            "oyuncu_etkisi": { "sadakat_artis": 15, "moral_artis": 10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_MEDYADA_PATLAMA_01",
+      "baslik": "Medyada Patlama",
+      "aciklama": "Formu düşük olan ve sürekli eleştirilen oyuncun {OYUNCU_ISIM}, maç sonu röportajında patladı ve 'Yönetim doğru transferler yapmazsa bu takım başarılı olamaz!' dedi. Sözleri viral oldu ve kulüp senden kellesini istiyor.",
+      "sartlar": {
+        "min_sayginlik": 35,
+        "max_sayginlik": 70
+      },
+      "secenekler": [
+        {
+          "metin": "Oyuncuya özür açıklaması yaptır.",
+          "sonuclar": {
+            "mesaj": "Baskılar sonucu oyuncun geri adım attı ve bir özür metni yayınladı. Kriz şimdilik kapandı, ancak oyuncunun kulüpteki günleri sayılı olabilir.",
+            "ajans_etkisi": { "etik_skor_artis": 5 }
+          }
+        },
+        {
+          "metin": "Yönetimi savun, oyuncuya para cezası ver.",
+          "sonuclar": {
+            "mesaj": "Kulübün yanında yer alarak oyuncuna sembolik bir para cezası verdin. Yönetim bu sadakatini takdir etti, ancak oyuncun ihanete uğradığını hissediyor ve sana olan tüm güvenini kaybetti.",
+            "kulup_iliski_artis": 20,
+            "oyuncu_etkisi": { "sadakat_azalis": -40, "moral_azalis": -25 }
+          }
+        },
+        {
+          "metin": "Sözleri 'çarpıtıldı' diye manipülasyon yap.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_40",
+            "basarili": {
+              "mesaj": "PR ekibinin de yardımıyla, röportajın bir kısmını kesip sosyal medyada yayarak sözlerin çarpıtıldığı algısı yarattın. İnanılmaz ama işe yaradı!",
+              "ajans_etkisi": { "etik_skor_azalis": -15 }
+            },
+            "basarisiz": {
+              "mesaj": "Manipülasyon çaban, röportajın tam kaydının yayınlanmasıyla ortaya çıktı. Hem yalancı durumuna düştün hem de krizi daha da büyüttün. Tam bir felaket!",
+              "sayginlik_degisimi": -15,
+              "ajans_etkisi": { "etik_skor_azalis": -25 }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_VERGI_CENNETI_01",
+      "baslik": "Vergi Cenneti Yatırımı",
+      "aciklama": "Finans danışmanın, oyuncun {OYUNCU_ISIM}'nın gelirinin bir kısmını vergi cenneti olarak bilinen bir ülkedeki paravan şirket üzerinden yönetmeyi teklif ediyor. Bu yasal gri alanda, büyük bir kâr potansiyeli ama aynı zamanda büyük bir risk var.",
+      "sartlar": {
+        "min_sayginlik": 50,
+        "max_sayginlik": 80
+      },
+      "secenekler": [
+        {
+          "metin": "Teklifi kabul et, riski al.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_70",
+            "basarili": {
+              "mesaj": "Operasyon başarıyla tamamlandı. Kimse bir şey fark etmedi ve hem sen hem de oyuncun vergiden büyük bir miktar tasarruf ettiniz.",
+              "butce_degisimi": 50000,
+              "ajans_etkisi": { "etik_skor_azalis": -30 }
+            },
+            "basarisiz": {
+              "mesaj": "SKANDAL! Finansal sızıntılar sonucu operasyon ortaya çıktı. 'Panama Belgeleri' benzeri bir skandalın parçası oldunuz. Ağır vergi cezaları ve büyük itibar kaybı kaçınılmaz.",
+              "butce_degisimi": -250000,
+              "sayginlik_degisimi": -25,
+              "ajans_etkisi": { "etik_skor_azalis": -50 }
+            }
+          }
+        },
+        {
+          "metin": "Reddet, temiz kal.",
+          "sonuclar": {
+            "mesaj": "Bu kirli oyuna bulaşmayı reddettin. Belki biraz para kaybettin ama ajansının itibarı ve etik duruşu sapasağlam.",
+            "ajans_etkisi": { "etik_skor_artis": 20 }
+          }
+        }
+      ]
+    },    
+    {
+      "id": "PROF_MILLI_LOBI_01",
+      "baslik": "Milli Takım Lobisi",
+      "aciklama": "Oyuncun {OYUNCU_ISIM} harika bir sezon geçiriyor ama bir türlü milli takıma davet edilmiyor. Milli takım teknik direktörünün, rakip ajanslardan birine yakın olduğu söyleniyor. Medyada bu konu tartışılmaya başlandı.",
+      "sartlar": {
+        "min_sayginlik": 45,
+        "max_sayginlik": 75
+      },
+      "secenekler": [
+        {
+          "metin": "Medyayı kullanarak baskı oluştur.",
+          "sonuclar": {
+            "mesaj": "Tanıdık gazeteciler aracılığıyla kamuoyu baskısı oluşturdun. Teknik direktör bu baskıya dayanamadı ve oyuncunu bir sonraki kampa çağırdı! Oyuncun sana minnettar.",
+            "sayginlik_degisimi": 5,
+            "oyuncu_etkisi": { "moral_artis": 20, "sadakat_artis": 10 }
+          }
+        },
+        {
+          "metin": "Federasyondaki bağlantılarını kullan.",
+          "sonuclar": {
+            "mesaj": "Federasyon yönetimiyle aranı iyi tutmanın meyvelerini topladın. Yaptığın 'rica' sonrası teknik direktöre oyuncunu kadroya alması yönünde bir 'tavsiye' iletildi.",
+            "sayginlik_degisimi": 3
+          }
+        },
+        {
+          "metin": "Sabret, performansı konuşacak.",
+          "sonuclar": {
+            "mesaj": "Oyuncuna sabırlı olmasını ve sahada konuşmasını söyledin. Ancak oyuncun, senin onun için yeterince savaşmadığını düşünüyor ve hayal kırıklığına uğradı.",
+            "oyuncu_etkisi": { "sadakat_azalis": -15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PROF_SPONSOR_CATISMASI_01",
+      "baslik": "Sponsor Çatışması",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}'nın kişisel ayakkabı sponsoru (Marka A), kulübün yeni anlaştığı forma sponsoruyla (Marka B) rakip. Kulüp, oyuncunun sadece kendi sponsorlarının ürünlerini giymesi için baskı yapıyor, bu da oyuncunun kişisel anlaşmasını tehlikeye atıyor.",
+      "sartlar": {
+        "min_sayginlik": 40,
+        "max_sayginlik": 80
+      },
+      "secenekler": [
+        {
+          "metin": "Kulüple pazarlık yap, orta yolu bul.",
+          "sonuclar": {
+            "mesaj": "Uzun pazarlıklar sonucu, oyuncunun maçlar dışında kendi sponsorunu kullanabileceği bir formül üzerinde anlaştınız. İki tarafı da idare etmeyi başardın.",
+            "sayginlik_degisimi": 5,
+            "kulup_iliski_artis": 5
+          }
+        },
+        {
+          "metin": "Oyuncunun kişisel sponsorluğunu feshet.",
+          "sonuclar": {
+            "mesaj": "Kulüple arayı bozmamak için oyuncunun kişisel sponsorluk anlaşmasını feshettin. Oyuncu büyük bir gelir kaybetti ve bu karardan dolayı sana çok kızgın.",
+            "oyuncu_etkisi": { "moral_azalis": -20, "sadakat_azalis": -20 }
+          }
+        },
+        {
+          "metin": "Yasal yollara başvur.",
+          "sonuclar": {
+            "mesaj": "Avukatın, oyuncunun kişisel anlaşmalarının kulübü bağlamadığı yönünde bir ihtarname çekti. Yasal olarak haklısın ama bu agresif tavır kulüple ilişkilerini dondurdu.",
+            "kulup_iliski_azalis": -30,
+            "ajans_etkisi": { "etik_skor_artis": 5 }
+          }
+        }
+      ]
+    }
+  ],
+  "elit_krizleri": [
+    {
+      "id": "ELIT_001",
+      "baslik": "Medyada Karalama Kampanyası",
+      "aciklama": "Rakip ajans {RAKIP_AJANS_ISIM}, en değerli oyuncun {OYUNCU_ISIM}'i ayartmak için medyada sana karşı bir karalama kampanyası başlattı. 'Oyuncusunun kariyerini kötü yönetiyor' şeklinde haberler çıkıyor.",
+      "sartlar": {
+        "min_sayginlik": 61,
+        "max_sayginlik": 100,
+        "oyuncu_sartlari": {
+          "min_populerite": 70
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Oyuncumla basın toplantısı düzenle. (1 AP)",
+          "sonuclar": {
+            "basari_sansi_turu": "BASKIYA_DAYANIKLILIK_BAZLI",
+            "basarili": {
+              "mesaj": "Basın toplantısı harika geçti! Kamuoyunu arkanıza topladınız. (Saygınlık +10, Oyuncu Morali 100)",
+              "sayginlik_degisimi": 10,
+              "oyuncu_etkisi": { "moral_artis": 100 }
+            },
+            "basarisiz": {
+              "mesaj": "Basın toplantısı tam bir felaketti! Kriz daha da büyüdü. (Saygınlık -10, Oyuncu Moral -20)",
+              "sayginlik_degisimi": -10,
+              "oyuncu_etkisi": { "moral_azalis": 20 }
+            }
+          }
+        },
+        {
+          "metin": "Sessiz kal, fırtına dinsin.",
+          "sonuclar": {
+            "mesaj": "Sessizliğin, iddiaları kabul ettiğin şeklinde yorumlandı. Oyuncunun sana olan güveni sarsıldı. (Moral -15, Sadakat -15, Oyuncunun Aklı Çelindi!)",
+            "oyuncu_etkisi": { "moral_azalis": 15, "sadakat_azalis": 15, "akli_celindi": true }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ELIT_POLITIK_SLOGAN_01",
+      "baslik": "Politik Slogan Kutlaması",
+      "aciklama": "En büyük yıldızın {OYUNCU_ISIM}, attığı kritik bir gol sonrası kamerasının önünde uluslararası arenada tartışmalı bir politik hareketin sloganını attı. FIFA inceleme başlattı, sponsorlar rahatsız ve kulübü sessiz kalarak topu sana attı.",
+      "sartlar": {
+        "min_sayginlik": 70,
+        "max_sayginlik": 100,
+        "oyuncu_sartlari": {
+          "min_populerite": 80
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "Oyuncunun 'kişisel inanç özgürlüğü' olduğunu savun.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_50",
+            "basarili": {
+              "mesaj": "Cesur duruşun, insan hakları savunucularından ve belirli bir kesimden büyük destek gördü. Oyuncun, arkasında durduğun için sana minnettar. Ancak bazı sponsorlar bu politik duruştan rahatsız oldu.",
+              "sayginlik_degisimi": 5,
+              "oyuncu_etkisi": { "sadakat_artis": 15 }
+            },
+            "basarisiz": {
+              "mesaj": "FIFA, politik mesajlara tolerans göstermedi ve oyuncuna ağır bir para cezası kesti. Kulüp, bu krizi yönetemediğin için seninle olan ilişkisini gözden geçiriyor.",
+              "butce_degisimi": -100000,
+              "kulup_iliski_azalis": -15
+            }
+          }
+        },
+        {
+          "metin": "İmaj kampanyasıyla mesajı 'barış çağrısı' olarak lanse et.",
+          "sonuclar": {
+            "mesaj": "Halkla ilişkiler uzmanların harikalar yarattı! Oyuncunun mesajı 'küresel barış' çağrısı olarak yeniden çerçevelendi ve kriz bir anda olumlu bir havaya büründü. Bu usta manevra, saygınlığını arşa çıkardı.",
+            "sayginlik_degisimi": 15,
+            "ajans_etkisi": { "etik_skor_azalis": -5 }
+          }
+        },
+        {
+          "metin": "Sessiz kal, topu kulübe at.",
+          "sonuclar": {
+            "mesaj": "Sorumluluk almaktan kaçındın. Kulüp, krizi tek başına yönetmek zorunda kaldı ve bu durumdan hiç memnun olmadılar. Oyuncun ise bu zor anında onu yalnız bıraktığını düşünüyor.",
+            "oyuncu_etkisi": { "sadakat_azalis": -20 },
+            "kulup_iliski_azalis": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ELIT_IRKCI_PAYLASIM_01",
+      "baslik": "Irkçı Paylaşım Skandalı",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}'nın eski sosyal medya hesabından yıllar önce yaptığı ırkçı bir yorum, birileri tarafından tekrar gündeme getirildi. Paylaşım viral oldu ve dünya çapında büyük bir tepki topladı. Sponsorlar anlaşmaları feshetme tehdidinde bulunuyor.",
+      "sartlar": {
+        "min_sayginlik": 75
+      },
+      "secenekler": [
+        {
+          "metin": "Oyuncuya hemen özür dilet ve hesaplarını kapattır.",
+          "sonuclar": {
+            "mesaj": "Oyuncun kamuoyu önünde gözyaşları içinde özür diledi ve sosyal medya hesaplarını kapattı. Bu hızlı ve samimi tepki, krizin daha fazla büyümesini engelledi ve etik duruşunu gösterdi.",
+            "sayginlik_degisimi": 5,
+            "ajans_etkisi": { "etik_skor_artis": 15 }
+          }
+        },
+        {
+          "metin": "Hesabın hacklendiğini iddia et.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_20",
+            "basarili": {
+              "mesaj": "İnanılmaz ama, 'hesabım çalınmıştı' yalanına kamuoyunun bir kısmını inandırmayı başardın. Kriz geçici olarak duruldu ama bu çok riskli bir hamleydi.",
+              "ajans_etkisi": { "etik_skor_azalis": -20 }
+            },
+            "basarisiz": {
+              "mesaj": "Kimse yalanına inanmadı. Hatta bilgisayar uzmanları, paylaşımın oyuncunun kendi telefonundan yapıldığını kanıtladı. Hem yalancı durumuna düştün hem de ırkçılığı örtbas etmeye çalışmakla suçlandın. Bu, kariyerinin sonu olabilir.",
+              "sayginlik_degisimi": -40,
+              "ajans_etkisi": { "etik_skor_azalis": -50 }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ELIT_FIFA_IHLAL_01",
+      "baslik": "FIFA Kuralları İhlali",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}'nın son transferinde, FIFA tarafından yasaklanmış üçüncü parti bir fon kullandığına dair ciddi iddialar var. FIFA soruşturma başlattı ve transfer yasağı kapıda.",
+      "sartlar": {
+        "min_sayginlik": 80
+      },
+      "secenekler": [
+        {
+          "metin": "FIFA ile tam iş birliği yap.",
+          "sonuclar": {
+            "mesaj": "Soruşturmada şeffaf davranarak FIFA ile tam iş birliği yaptın. Bu iyi niyetin sayesinde olası bir transfer yasağından kurtuldun ve sadece hafif bir para cezası aldın.",
+            "butce_degisimi": -250000,
+            "ajans_etkisi": { "etik_skor_artis": 10 }
+          }
+        },
+        {
+          "metin": "İddiaları reddet ve FIFA'ya dava aç.",
+          "sonuclar": {
+            "basari_sansi_turu": "AVUKAT_BAZLI",
+            "basarili": {
+              "mesaj": "Avukatların harika bir savunma yaparak iddiaları çürüttü ve FIFA'ya karşı açtığın davayı kazandın! Bu zafer, seni sektörde dokunulmaz bir efsane haline getirdi.",
+              "sayginlik_degisimi": 20,
+              "butce_degisimi": -100000
+            },
+            "basarisiz": {
+              "mesaj": "FIFA'ya kafa tutmak kötü bir fikirdi. Kanıtlar çok güçlüydü ve davayı kaybettin. Hem ağır bir para cezası aldın hem de 2 sezon transfer yasağı. Ajansın büyük bir darbe aldı.",
+              "butce_degisimi": -500000,
+              "sayginlik_degisimi": -25
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ELIT_SPONSOR_SKANDALI_01",
+      "baslik": "Sponsor Skandalı",
+      "aciklama": "Oyuncun {OYUNCU_ISIM}'nın en büyük sponsoru olan küresel şirket, büyük bir kara para aklama skandalıyla suçlanıyor. Medya, oyuncunun bu 'kirli' markanın yüzü olmasını eleştiriyor ve imajı tehlikede.",
+      "sartlar": {
+        "min_sayginlik": 65
+      },
+      "secenekler": [
+        {
+          "metin": "Sponsorluk anlaşmasını derhal feshet.",
+          "sonuclar": {
+            "mesaj": "Hızlı bir kararla sponsorluk anlaşmasını feshederek oyuncunun imajını korudun. Bu etik duruşun takdir topladı ancak oyuncu yıllık {BUTCE_DEGISIMI_MUTLAK} gelir kaybetti.",
+            "butce_degisimi": -2000000,
+            "sayginlik_degisimi": 5,
+            "ajans_etkisi": { "etik_skor_artis": 20 }
+          }
+        },
+        {
+          "metin": "Sponsoru destekle, 'masumiyet karinesi' de.",
+          "sonuclar": {
+            "basari_sansi_turu": "SABIT_30",
+            "basarili": {
+              "mesaj": "Risk aldın ve kazandın! Sponsor, aklanmayı başardı ve bu zor gününde yanlarında olduğun için sana olan minnetlerini iki katı bir ödeme ile gösterdiler.",
+              "butce_degisimi": 2000000
+            },
+            "basarisiz": {
+              "mesaj": "Sponsor suçlu bulundu! Kirli bir markayı savunduğun için hem senin hem de oyuncunun imajı yerle bir oldu. Diğer sponsorlar da anlaşmalarını gözden geçiriyor.",
+              "sayginlik_degisimi": -15,
+              "oyuncu_etkisi": { "populerite_azalis": -20 }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ELIT_PSIKOLOJIK_DESTEK_01",
+      "baslik": "Yıldızın Yükü",
+      "aciklama": "En büyük yıldızın {OYUNCU_ISIM}, son zamanlardaki yoğun baskı ve medya ilgisi nedeniyle mental olarak çöktüğünü ve profesyonel psikolojik desteğe ihtiyacı olduğunu itiraf etti.",
+      "sartlar": {
+        "min_sayginlik": 70,
+        "oyuncu_sartlari": {
+            "min_baskiya_dayaniklilik": 12
+        }
+      },
+      "secenekler": [
+        {
+          "metin": "En iyi spor psikoloğuyla anlaş.",
+          "sonuclar": {
+            "mesaj": "Oyuncunun sağlığını her şeyin önünde tuttun. {BUTCE_DEGISIMI_MUTLAK} maliyetle anlaştığın psikolog, oyuncunun kısa sürede toparlanmasını sağladı. Oyuncun bu desteğini asla unutmayacak.",
+            "butce_degisimi": -50000,
+            "oyuncu_etkisi": { "moral_artis": 100, "sadakat_artis": 30 }
+          }
+        },
+        {
+          "metin": "Medyaya 'güçlü' görünmesini sağla.",
+          "sonuclar": {
+            "mesaj": "Oyuncunun zayıflığını bir imaj sorunu olarak gördün ve ona 'güçlü olmasını' telkin ettin. Oyuncu, onu anlamadığını düşünerek büyük bir hayal kırıklığı yaşadı ve sana olan tüm güvenini kaybetti.",
+            "oyuncu_etkisi": { "sadakat_azalis": -50, "moral_azalis": -30 },
+            "ajans_etkisi": { "etik_skor_azalis": -15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ELIT_GUVEN_SORUNU_01",
+      "baslik": "Güven Sorunu",
+      "aciklama": "Yıllardır temsil ettiğin ve bir dünya yıldızına dönüştürdüğün {OYUNCU_ISIM}, son zamanlarda ajansının çıkarlarının kendi çıkarlarının önüne geçtiğini düşünmeye başlamış. Rakip ajansların kulağına kar suyu kaçırdığı belli.",
+      "sartlar": {
+        "min_sayginlik": 80
+      },
+      "secenekler": [
+        {
+          "metin": "Açık ve samimi bir görüşme yap.",
+          "sonuclar": {
+            "basari_sansi_turu": "SADAKAT_BAZLI",
+            "basarili": {
+              "mesaj": "Oyuncunla baş başa konuştun ve ona ne kadar değer verdiğini hatırlattın. Aranızdaki tüm şüpheler ortadan kalktı ve ilişkiniz eskisinden daha güçlü.",
+              "oyuncu_etkisi": { "sadakat_artis": 40, "moral_artis": 20 }
+            },
+            "basarisiz": {
+              "mesaj": "Tüm çabalarına rağmen oyuncunu ikna edemedin. 'Artık sana güvenmiyorum' diyerek ajansından ayrılmaya karar verdi. En büyük yıldızını kaybettin.",
+              "oyuncu_kaybi": true,
+              "sayginlik_degisimi": -15
+            }
+          }
+        },
+        {
+          "metin": "Taleplerini hemen yerine getir.",
+          "sonuclar": {
+            "mesaj": "Oyuncunun tüm finansal taleplerini ve isteklerini sorgusuzca kabul ettin. Oyuncu şimdilik mutlu ama artık kontrolün onda olduğunu biliyor. Bu durum gelecekte başına daha büyük dertler açabilir.",
+            "butce_degisimi": -100000,
+            "oyuncu_etkisi": { "sadakat_artis": 5 }
+          }
+        }
+      ]
+    }
+  ]
+}

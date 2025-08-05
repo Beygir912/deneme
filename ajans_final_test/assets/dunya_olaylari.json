@@ -1,0 +1,54 @@
+{
+  "finansal_olaylar": [
+    {
+      "id": "DUNYA_FIN_001",
+      "baslik": "Yatırımcı Dopingi!",
+      "haber_metni": "Katarlı bir yatırımcı konsorsiyumu, {KULUP_ISIM} kulübünü satın aldı! Kulübün transfer bütçesinin önümüzdeki sezon için devasa bir artış göstermesi bekleniyor.",
+      "sartlar": {
+        "min_kulup_itibar": 75,
+        "max_kulup_itibar": 90,
+        "kulup_ozellik_sarti": "YATIRIMCI_YOK"
+      },
+      "sonuclar": {
+        "kulup_etkisi": {
+          "butce_kategorisi_artis": 2,
+          "itibar_artis": 5,
+          "yeni_ozellik_ekle": "YATIRIMCI_DESTEKLI"
+        }
+      }
+    }
+  ],
+  "teknik_direktor_olaylari": [
+    {
+      "id": "DUNYA_TD_001",
+      "baslik": "Teknik Direktör Kovuldu!",
+      "haber_metni": "{KULUP_ISIM}, ligdeki kötü gidişatın faturasını teknik direktöre kesti ve yollarını ayırdı. Takımın başına kimin geçeceği merak konusu.",
+      "sartlar": {
+        "min_kulup_itibar": 80,
+        "kulup_lig_pozisyon_sarti": "SON_5"
+      },
+      "sonuclar": {
+        "kulupteki_oyunculara_etki": {
+          "moral_degisim_araligi": [-20, 5],
+          "status_degisimi": "BELIRSIZ"
+        }
+      }
+    }
+  ],
+  "rakip_ajans_olaylari": [
+    {
+      "id": "DUNYA_RAKIP_001",
+      "baslik": "Rekor Transfer!",
+      "haber_metni": "Süper menajer {RAKIP_AJANS_ISIM}, portföyündeki genç yıldız adayını {KULUP_ISIM}'e €{TRANSFER_BEDELI} gibi rekor bir bedelle transfer ederek piyasayı sarstı!",
+      "sartlar": {
+        "min_rakip_ajans_sayginlik": 70
+      },
+      "sonuclar": {
+        "rakip_ajans_etkisi": {
+          "sayginlik_artis": 5,
+          "butce_artis_araligi": [20000000, 50000000]
+        }
+      }
+    }
+  ]
+}
