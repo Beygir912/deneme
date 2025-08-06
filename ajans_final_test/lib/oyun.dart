@@ -1,7 +1,5 @@
 import 'models/milli_takim.dart';
 import 'package:ajans_final_test/models/karakter_ozelligi.dart';
-import 'package:ajans_final_test/models/karakter_ozelligi.dart';
-
 import 'dart:convert';
 import 'dart:math';
 import 'package:flutter/services.dart' show rootBundle;
@@ -154,10 +152,10 @@ class Oyun {
     oyuncuIstekPuani += (ajans.sayginlik - rakipAjans.sayginlik) * 0.5;
     oyuncuIstekPuani += (ajans.bolgeHakimiyeti[hedefOyuncu.ulke] ?? 0) * 0.3;
     oyuncuIstekPuani -= hedefOyuncu.sadakat * 0.4;
-    if (hedefOyuncu.gorunurKarakter.contains(KarakterOzelligi.hirsli)) {
+    if (hedefOyuncu.gorunurKarakter.contains(Karakter.hirsli)) {
       oyuncuIstekPuani += 15;
     }
-    if (hedefOyuncu.gorunurKarakter.contains(KarakterOzelligi.sadik)) {
+    if (hedefOyuncu.gorunurKarakter.contains(Karakter.sadik)) {
       oyuncuIstekPuani -= 25;
     }
     bool oyuncuIstekli = oyuncuIstekPuani.clamp(5, 95) > 50;
@@ -279,7 +277,7 @@ class Oyun {
         sans += sosyalMedyaMng.trendTakibi / 15.0;
       }
 
-      if (oyuncu.gorunurKarakter.contains(KarakterOzelligi.medyaDostu)) {
+      if (oyuncu.gorunurKarakter.contains(Karakter.medyaDostu)) {
         sans += 5.0;
       }
 
@@ -965,7 +963,7 @@ class Oyun {
         void oyuncuPerformansiniGuncelle(Oyuncu oyuncu, int atilanGol, int yenilenGol) {
           oyuncu.sezonlukMacSayisi++;
           double populeriteArtisi = 0.5;
-          if (oyuncu.gorunurKarakter.contains(KarakterOzelligi.medyaDostu)) { populeriteArtisi *= 1.5; }
+          if (oyuncu.gorunurKarakter.contains(Karakter.medyaDostu)) { populeriteArtisi *= 1.5; }
           oyuncu.populerite = (oyuncu.populerite + populeriteArtisi).clamp(0.0, 100.0);
           switch (oyuncu.mevki) {
             case 'Forvet':
@@ -1016,7 +1014,7 @@ class Oyun {
         if (evSahibiOyuncumuz != null) {
           if (deplasmanKazandi) {
             int moralKaybi = -10 - (liderEtkisi ?? 0);
-            if (evSahibiOyuncumuz.gorunurKarakter.contains(KarakterOzelligi.hirsli)) { moralKaybi = -15 - (liderEtkisi ?? 0); }
+            if (evSahibiOyuncumuz.gorunurKarakter.contains(Karakter.hirsli)) { moralKaybi = -15 - (liderEtkisi ?? 0); }
             evSahibiOyuncumuz.moral = (evSahibiOyuncumuz.moral + moralKaybi).clamp(0, 100);
           } else if (evSahibiKazandi) {
              evSahibiOyuncumuz.moral = (evSahibiOyuncumuz.moral + 5).clamp(0, 100);
@@ -1025,7 +1023,7 @@ class Oyun {
         if (deplasmanOyuncumuz != null) {
            if (evSahibiKazandi) {
             int moralKaybi = -10 - (liderEtkisi ?? 0);
-            if (deplasmanOyuncumuz.gorunurKarakter.contains(KarakterOzelligi.hirsli)) { moralKaybi = -15 - (liderEtkisi ?? 0); }
+            if (deplasmanOyuncumuz.gorunurKarakter.contains(Karakter.hirsli)) { moralKaybi = -15 - (liderEtkisi ?? 0); }
             deplasmanOyuncumuz.moral = (deplasmanOyuncumuz.moral + moralKaybi).clamp(0, 100);
           } else if (deplasmanKazandi) {
              deplasmanOyuncumuz.moral = (deplasmanOyuncumuz.moral + 5).clamp(0, 100);
@@ -1071,13 +1069,13 @@ class Oyun {
       List<Oyuncu> potansiyelHedefler = ajans.oyuncular.where((p) => !p.akliCelindi).toList();
       if (potansiyelHedefler.isEmpty) continue;
       potansiyelHedefler.sort((a, b) => (a.moral + a.sadakat).compareTo(b.moral + b.sadakat));
-      final hedefOyuncu = potansiyelHedefler.firstOrNull;
-      if (hedefOyuncu != null && hedefOyuncu.sadakat > 70 && hedefOyuncu.moral > 70) continue;
+      final hedefOyuncu = potansiyelHedefler.first;
+      if (hedefOyuncu != > 70 && hedefOyuncu.moral > 70) continue;
       double basariSansi = 10.0;
       basariSansi += (rakip.sayginlik - ajans.sayginlik) / 2.0;
-      basariSansi += (50 - (hedefOyuncu?.moral ?? 50));
+      basariSansi += (50 - (hedefOyuncu?.moral);
       basariSansi += (60 - hedefOyuncu.sadakat) * 1.5;
-      if (hedefOyuncu?.gorunurKarakter.contains(KarakterOzelligi.sadik) == true) { basariSansi /= 3; }
+      if (hedefOyuncu?.gorunurKarakter.contains(Karakter.sadik) == true) { basariSansi /= 3; }
       if (random.nextDouble() * 100 < basariSansi.clamp(5, 90)) {
         hedefOyuncu.akliCelindi = true;
         gorevBildirimleri.add("🚨 KRİZ! Rakip ajans ${rakip.ajansAdi}, oyuncun ${hedefOyuncu.isim}'in aklini çeldi! Oyuncu, seninle olan sözleşmesini feshetmeyi düşünüyor. Acilen onunla konuşmalisin.");
@@ -1095,7 +1093,7 @@ class Oyun {
         double iknaSansi = 50.0;
         iknaSansi += ajans.sayginlik / 2;
         iknaSansi += oyuncu.sadakat / 1.5;
-        if (oyuncu.gorunurKarakter.contains(KarakterOzelligi.sadik)) { iknaSansi += 25; }
+        if (oyuncu.gorunurKarakter.contains(Karakter.sadik)) { iknaSansi += 25; }
         if (oyuncu.motivasyon == Motivasyon.sadakat) iknaSansi += 25;
         if (random.nextDouble() * 100 < iknaSansi.clamp(10, 95)) {
           oyuncu.akliCelindi = false;
@@ -1160,9 +1158,14 @@ class Oyun {
   /// Lig adına karşılık gelen bölgeyi, o ligdeki ilk kulübün ülkesinden bulur.
   Bolge? getBolgeFromLig(String ligAdi) {
     final lig = ligler.firstWhereOrNull((l) => l.isim == ligAdi);
-    if (lig == null || lig.kulupler.isEmpty) return null;
+    if (lig == null) return null;
+    for ( var kulup.in lig.kulupler) {
+      if (kulup.oyuncular.isNotEmpty) {
     return lig.kulupler.first.ulke;
   }
+     }
+    return null; 
+    }
 
   void _kulisFaaliyetleriniKontrolEt() {
     if (aktifKulisFaaliyetleri.isEmpty) return;
@@ -1306,9 +1309,9 @@ class Oyun {
         olusturulanYetenekler[yetenek] = (hedefGenelGuc + random.nextInt(11) - 5).clamp(1, 99);
       }
 
-      List<KarakterOzelligi> ozellikler = [];
+      List<Karakter> ozellikler = [];
       if (random.nextInt(100) < 30) {
-        ozellikler.add(KarakterOzelligi.values[random.nextInt(KarakterOzelligi.values.length)]);
+        ozellikler.add(Karakter.values[random.nextInt(Karakter.values.length)]);
       }
       
       final rastgeleAd = adListesi[random.nextInt(adListesi.length)];
@@ -1333,7 +1336,7 @@ class Oyun {
       yeniYetenek.populerite = (yeniYetenek.genelGuc / 4).toDouble();
       bulunanlar.add(yeniYetenek);
     }
-    }
+    
     return bulunanlar;
   }
 
@@ -1441,8 +1444,8 @@ class Oyun {
       } 
       else {
         double sakatlikSansi = 1.0;
-        if (oyuncu.gorunurKarakter.contains(KarakterOzelligi.hirsli)) { sakatlikSansi += 2.0; }
-        if (oyuncu.gorunurKarakter.contains(KarakterOzelligi.sakatligaMeyilli)) { sakatlikSansi *= 5; }
+        if (oyuncu.gorunurKarakter.contains(Karakter.hirsli)) { sakatlikSansi += 2.0; }
+        if (oyuncu.gorunurKarakter.contains(Karakter.sakatligaMeyilli)) { sakatlikSansi *= 5; }
         if (random.nextDouble() * 100 < sakatlikSansi) {  
           oyuncu.sakatMi = true;
           oyuncu.sakatlikSuresi = random.nextInt(6) + 2;
@@ -1712,7 +1715,7 @@ void _oyuncuGorevleriniKontrolEt() {
   if (ajans.oyuncular.isEmpty) return;
 
   final Map<String, List<Oyuncu>> liderlerByKulup = {};
-  final liderler = ajans.oyuncular.where((p) => p.yas > 28 && p.gorunurKarakter.contains(KarakterOzelligi.lider));
+  final liderler = ajans.oyuncular.where((p) => p.yas > 28 && p.gorunurKarakter.contains(Karakter.lider));
   for (var lider in liderler) {
     if (lider.kulup != null) {
       if (!liderlerByKulup.containsKey(lider.kulup!)) {
@@ -1771,8 +1774,8 @@ void _oyuncuGorevleriniKontrolEt() {
         double hirsBonusu = (oyuncu.kisilik.hirs - 10) * 1.0;
         double ilgiBonusu = oyuncu.ilgiPuani / 10.0;
         double gorunurKarakterBonusu = 0;
-        if(oyuncu.gorunurKarakter.contains(KarakterOzelligi.caliskan)) gorunurKarakterBonusu += 15.0;
-        if(oyuncu.gorunurKarakter.contains(KarakterOzelligi.tembel)) gorunurKarakterBonusu -= 25.0;
+        if(oyuncu.gorunurKarakter.contains(Karakter.caliskan)) gorunurKarakterBonusu += 15.0;
+        if(oyuncu.gorunurKarakter.contains(Karakter.tembel)) gorunurKarakterBonusu -= 25.0;
         gelisimSansi += profesyonellikBonusu + hirsBonusu + ilgiBonusu + gorunurKarakterBonusu;
         if (random.nextDouble() * 100 < gelisimSansi.clamp(1, 75)) {
            yeniDeger++;
